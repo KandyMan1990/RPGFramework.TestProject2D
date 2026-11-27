@@ -13,6 +13,8 @@ namespace Test2D.PlayModeTests
         internal const string SCREEN  = "UseCaseScreen";
         internal const string MOVEMENT = "UseCaseMovement";
         internal const string ANIMATION = "UseCaseAnimation";
+        internal const string PARTY = "UseCaseParty";
+        internal const string PARTY_TILES = "UseCasePartyTiles";
         internal const string ANIMATION_TILES = "UseCaseAnimationTiles";
         internal const string MOVEMENT_TILES = "UseCaseMovementTiles";
 
