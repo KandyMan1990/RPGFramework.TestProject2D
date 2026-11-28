@@ -516,7 +516,22 @@ MonoBehaviour:
       m_Width: 0
       m_Count: 1
       m_DefaultValue: 0
-    m_LastFieldId: 2
+    - m_Id: 3
+      m_Name: Level
+      m_Width: 2
+      m_Count: 1
+      m_DefaultValue: 1
+    - m_Id: 4
+      m_Name: Hp
+      m_Width: 4
+      m_Count: 1
+      m_DefaultValue: 100
+    - m_Id: 5
+      m_Name: MaxHp
+      m_Width: 4
+      m_Count: 1
+      m_DefaultValue: 100
+    m_LastFieldId: 5
     m_Offset: 96
     m_Description: 'Every playable character, a record each: who it is, whether they have joined, and the game''s own fields beside them. Its count is the game''s, and its defaults a new game''s'
     m_DefaultValue: 0
@@ -586,7 +601,7 @@ MonoBehaviour:
       m_Count: 1
       m_DefaultValue: 0
     m_LastFieldId: 4
-    m_Offset: 124
+    m_Offset: 140
     m_Description: 'Where each member of the party stood when the game was saved, and which way they faced in degrees around the field''s up axis: a record a party slot, slot 0 the leader, as many as Party has. Its defaults are not used'
     m_DefaultValue: 0
     m_ElementDefaults: []

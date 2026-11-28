@@ -526,6 +526,24 @@
                     "initialStateCheck": false
                 },
                 {
+                    "name": "PreviousMember",
+                    "type": "Button",
+                    "id": "dbf66219-b643-457d-8997-93ad7602bae1",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "NextMember",
+                    "type": "Button",
+                    "id": "903fe4da-9e0f-48b9-9297-ec33eced64db",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
                     "name": "Point",
                     "type": "PassThrough",
                     "id": "79fec3be-af49-4c62-ac34-a75de30a97e4",
@@ -833,6 +851,50 @@
                     "processors": "",
                     "groups": "Gamepad",
                     "action": "Delete",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "62c93390-5631-41ba-b7cc-53b13eb4b957",
+                    "path": "<Keyboard>/1",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "Keyboard&Mouse",
+                    "action": "PreviousMember",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "d0765d09-20d0-420b-a23a-249304f5f1c3",
+                    "path": "<Gamepad>/leftShoulder",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "Gamepad",
+                    "action": "PreviousMember",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "24f1e1bd-b13b-4ba9-9af7-8a78a6c0d7bf",
+                    "path": "<Keyboard>/3",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "Keyboard&Mouse",
+                    "action": "NextMember",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "2e3fe253-7ae8-4b29-aefc-2830bb552777",
+                    "path": "<Gamepad>/rightShoulder",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "Gamepad",
+                    "action": "NextMember",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
