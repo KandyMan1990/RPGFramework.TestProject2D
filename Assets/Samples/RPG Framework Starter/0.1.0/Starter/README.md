@@ -41,6 +41,7 @@ As with a new project from a template, a few steps come first:
 | `StarterModuleDatabase`, `StarterSceneDatabase` | Each module's id to the interface its scene binds, and that interface to the scene's name |
 | `StarterModuleRouter` | The framework's routes, from `DefaultModuleRouter`, and the splash screen's: on to the title |
 | `Variable Map` | Every variable a framework package requires, with its default |
+| `Item Database`, `Item Icons/` | Four items of three kinds, each kind's placeholder icon, exported to `StreamingAssets/Items.bin` |
 | `Starter Input Actions` | A **Player** map for the field and battle — `Movement`, `Confirm`, `Cancel`, `Menu`, the shoulders and triggers, `Start` and `Select` — and the **UI** map the menus and UI Toolkit read, with the menus' `Delete`. Confirm is E or the pad's south button, Enter and Space left free |
 | `Transitions/` | The transition config and database, using Core's fade, and the router's config |
 | `Dialogue/` | The dialogue window, using Core's, and its text styles |
@@ -59,6 +60,9 @@ As with a new project from a template, a few steps come first:
   config; no code is needed.
 - **Variables**: declare your game's in the `Variable Map`. When a framework package adds a required variable, **Add
   Missing Required Variables** in its inspector declares it.
+- **Items**: list your game's in the `Item Database`, its kinds first with their icons, then press **Export** in its
+  inspector. A player reads the file it writes, and a build refuses one that no longer matches the database. The four
+  items' text keys (`Items/Potion`, `Items/PotionHelp` and so on) are for your own spreadsheet's `Items` sheet.
 - **Text**: the menus' localisation keys are in the Menu Sample's installer. Replace them with your own spreadsheet's
   (RPG Framework Localisation's README).
 - **The debug room**: install RPG Framework Debug Room and add `ENABLE_RPG_FRAMEWORK_DEBUG` to a build profile's
