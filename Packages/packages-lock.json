@@ -206,24 +206,23 @@
       "hash": "1742990878be06a1712b0a7e48a999b56ad96cb2"
     },
     "com.unity.2d.animation": {
-      "version": "17.0.2",
+      "version": "17.0.3",
       "depth": 0,
       "source": "registry",
       "dependencies": {
-        "com.unity.2d.common": "16.0.0",
+        "com.unity.2d.common": "16.0.1",
         "com.unity.2d.sprite": "1.0.0",
-        "com.unity.collections": "2.4.3",
         "com.unity.modules.animation": "1.0.0",
         "com.unity.modules.uielements": "1.0.0"
       },
       "url": "https://packages.unity.com"
     },
     "com.unity.2d.aseprite": {
-      "version": "7.0.1",
+      "version": "7.0.2",
       "depth": 0,
       "source": "registry",
       "dependencies": {
-        "com.unity.2d.common": "16.0.0",
+        "com.unity.2d.common": "16.0.1",
         "com.unity.2d.sprite": "1.0.0",
         "com.unity.2d.tilemap": "1.0.0",
         "com.unity.mathematics": "1.2.6",
@@ -232,7 +231,7 @@
       "url": "https://packages.unity.com"
     },
     "com.unity.2d.common": {
-      "version": "16.0.0",
+      "version": "16.0.1",
       "depth": 1,
       "source": "registry",
       "dependencies": {
@@ -246,11 +245,11 @@
       "url": "https://packages.unity.com"
     },
     "com.unity.2d.psdimporter": {
-      "version": "16.0.1",
+      "version": "16.0.2",
       "depth": 0,
       "source": "registry",
       "dependencies": {
-        "com.unity.2d.common": "16.0.0",
+        "com.unity.2d.common": "16.0.1",
         "com.unity.2d.sprite": "1.0.0",
         "com.unity.2d.tilemap": "1.0.0"
       },
@@ -263,11 +262,11 @@
       "dependencies": {}
     },
     "com.unity.2d.spriteshape": {
-      "version": "17.0.1",
+      "version": "17.0.2",
       "depth": 0,
       "source": "registry",
       "dependencies": {
-        "com.unity.2d.common": "16.0.0",
+        "com.unity.2d.common": "16.0.1",
         "com.unity.mathematics": "1.1.0",
         "com.unity.modules.physics2d": "1.0.0"
       },
@@ -285,7 +284,7 @@
       }
     },
     "com.unity.2d.tilemap.extras": {
-      "version": "10.0.1",
+      "version": "10.0.2",
       "depth": 0,
       "source": "registry",
       "dependencies": {
@@ -298,11 +297,11 @@
       "url": "https://packages.unity.com"
     },
     "com.unity.2d.tooling": {
-      "version": "5.0.1",
+      "version": "5.0.2",
       "depth": 0,
       "source": "registry",
       "dependencies": {
-        "com.unity.2d.common": "16.0.0"
+        "com.unity.2d.common": "16.0.1"
       },
       "url": "https://packages.unity.com"
     },
@@ -345,12 +344,10 @@
       "dependencies": {}
     },
     "com.unity.ide.rider": {
-      "version": "3.0.40",
+      "version": "3.1.1",
       "depth": 0,
       "source": "registry",
-      "dependencies": {
-        "com.unity.ext.nunit": "1.0.6"
-      },
+      "dependencies": {},
       "url": "https://packages.unity.com"
     },
     "com.unity.inputsystem": {
@@ -382,7 +379,7 @@
       "url": "https://packages.unity.com"
     },
     "com.unity.pipeline": {
-      "version": "0.9.1-exp.1",
+      "version": "1.0.1",
       "depth": 0,
       "source": "registry",
       "dependencies": {
@@ -439,7 +436,7 @@
       "url": "https://packages.unity.com"
     },
     "com.unity.settings-manager": {
-      "version": "2.1.1",
+      "version": "2.1.2",
       "depth": 3,
       "source": "registry",
       "dependencies": {},
