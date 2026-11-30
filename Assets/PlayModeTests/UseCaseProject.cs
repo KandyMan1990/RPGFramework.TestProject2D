@@ -28,6 +28,7 @@ namespace Test2D.PlayModeTests
         internal const string FIRST_CHARACTER    = "TestCharacterTerra";
         internal const string SECOND_CHARACTER   = "TestCharacterLocke";
         internal const string UNJOINED_CHARACTER = "TestCharacterBartz";
+        internal const string ITEM_COUNT         = "UseCaseItemCount";
 
         // Which way an entity faces, as GET_ENTITY_DIRECTION reads it: a 2D turn is anticlockwise from up the screen.
         internal const float FACING_RIGHT  = -90f;
