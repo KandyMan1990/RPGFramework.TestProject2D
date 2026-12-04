@@ -16,7 +16,6 @@
         "RPGFramework.Menu",
         "RPGFramework.Menu.SharedTypes",
         "RPGFramework.ModuleRouter",
-        "Unity.Mathematics",
         "StarterSample.SplashScreen"
     ],
     "includePlatforms": [],

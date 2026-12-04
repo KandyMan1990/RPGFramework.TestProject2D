@@ -30,10 +30,10 @@ namespace Test2D.PlayModeTests
         internal const string UNJOINED_CHARACTER = "TestCharacterBartz";
         internal const string ITEM_COUNT         = "UseCaseItemCount";
 
-        // UseCaseItemUse's member out of the party: the unjoined character, roster record 2, joined and shown second among
-        // the Item menu's members.
+        // UseCaseItemUse's member out of the party: the unjoined character, roster record 2, joined after the second
+        // character and shown third among the Item menu's members.
         internal const int RESERVE_RECORD = 2;
-        internal const int RESERVE_PLACE  = 1;
+        internal const int RESERVE_PLACE  = 2;
 
         // Which way an entity faces, as GET_ENTITY_DIRECTION reads it: a 2D turn is anticlockwise from up the screen.
         internal const float FACING_RIGHT  = -90f;

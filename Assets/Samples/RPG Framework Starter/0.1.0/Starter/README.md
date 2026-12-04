@@ -42,7 +42,7 @@ As with a new project from a template, a few steps come first:
 | `StarterModuleRouter` | The framework's routes, from `DefaultModuleRouter`, and the splash screen's: on to the title |
 | `Variable Map` | Every variable a framework package requires, with its default |
 | `Item Database`, `Item Icons/` | Five items of three kinds, each kind's placeholder icon, exported to `StreamingAssets/Items.bin` |
-| `Items/` | The code behind the database's three effects, `Heal`, `Camp` and `Battle`, and `StarterItemEffectDatabase`, which holds them by name for the global installer to bind |
+| `Items/` | The code behind the database's own effect, `Battle`, and `StarterItemEffectDatabase`, which holds it by name for the global installer to bind |
 | `Starter Input Actions` | A **Player** map for the field and battle — `Movement`, `Confirm`, `Cancel`, `Menu`, the shoulders and triggers, `Start` and `Select` — and the **UI** map the menus and UI Toolkit read, with the menus' `Delete`. Confirm is E or the pad's south button, Enter and Space left free |
 | `Transitions/` | The transition config and database, using Core's fade, and the router's config |
 | `Dialogue/` | The dialogue window, using Core's, and its text styles |
@@ -62,14 +62,16 @@ As with a new project from a template, a few steps come first:
 - **Variables**: declare your game's in the `Variable Map`. When a framework package adds a required variable, **Add
   Missing Required Variables** in its inspector declares it.
 - **Items**: list your game's in the `Item Database`, its kinds first with their icons, then press **Export** in its
-  inspector. A player reads the file it writes, and a build refuses one that no longer matches the database. The five
+  inspector. A player reads the file it writes, and a build refuses one that no longer matches the database. The six
   items' text keys (`Items/Potion`, `Items/PotionHelp` and so on) are for your own spreadsheet's `Items` sheet.
-- **What an item does** is its effect's code. Each effect the database declares is an `IItemEffect` in `Items/`, held
-  under its name's hash by `StarterItemEffectDatabase`: `Heal` raises one member's `Hp` by the item's first argument,
-  up to their `MaxHp`; `Camp` restores everyone's where saving is allowed; `Battle` starts the battle its two names
-  give, an encounter and an arena, unless a countdown is shown. An effect the database declares with no code here
-  refuses every item naming it, and the editor says so. Declare a new effect on the database, write its class, and add
-  it to `StarterItemEffectDatabase` under the same name.
+- **What an item does** is its effect's code. `Heal`, `Revive` and `Camp` are RPG Framework Core's own, over each
+  member's `Hp` and `MaxHp` in the `Roster`: the Potion heals one member 50, Salts bring a knocked-out member back with
+  an eighth of their maximum, and the Tent restores everyone where saving is allowed. **Add Core's Effects** in the
+  database's inspector declares them. Your game's own effects are each an `IItemEffect` in `Items/`, held under its
+  name's hash by `StarterItemEffectDatabase`: here `Battle`, which starts the battle its two names give, an encounter
+  and an arena, unless a countdown is shown. An effect the database declares with no code refuses every item naming
+  it, and the editor says so. Declare a new effect on the database, write its class, and add it to
+  `StarterItemEffectDatabase` under the same name.
 - **Text**: the menus' localisation keys are in the Menu Sample's installer. Replace them with your own spreadsheet's
   (RPG Framework Localisation's README).
 - **The debug room**: install RPG Framework Debug Room and add `ENABLE_RPG_FRAMEWORK_DEBUG` to a build profile's
