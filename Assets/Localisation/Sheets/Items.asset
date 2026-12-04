@@ -24,3 +24,9 @@ MonoBehaviour:
   - Items/TentHelp
   - Items/GateKey
   - Items/GateKeyHelp
+  - Items/CellarKey
+  - Items/CellarKeyHelp
+  - Items/OldLetter
+  - Items/OldLetterHelp
+  - Items/Horn
+  - Items/HornHelp

@@ -11,10 +11,12 @@
         "RPGFramework.DI",
         "RPGFramework.Field",
         "RPGFramework.Field.SharedTypes",
+        "RPGFramework.Hashing",
         "RPGFramework.Localisation",
         "RPGFramework.Menu",
         "RPGFramework.Menu.SharedTypes",
         "RPGFramework.ModuleRouter",
+        "Unity.Mathematics",
         "StarterSample.SplashScreen"
     ],
     "includePlatforms": [],

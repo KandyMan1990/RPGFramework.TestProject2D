@@ -8,6 +8,7 @@ using RPGFramework.Core;
 using RPGFramework.Core.Audio;
 using RPGFramework.Core.Databases;
 using RPGFramework.Core.Dialogue.UI;
+using RPGFramework.Core.Items;
 using RPGFramework.Core.Memory;
 using RPGFramework.Core.SharedTypes;
 using RPGFramework.Core.Transitions;
@@ -18,6 +19,7 @@ using RPGFramework.Localisation;
 using RPGFramework.Menu;
 using RPGFramework.Menu.SharedTypes.Stores;
 using RPGFramework.ModuleRouter;
+using StarterSample.Items;
 using UnityEngine;
 using UnityEngine.Audio;
 
@@ -106,6 +108,8 @@ namespace StarterSample
             container.BindSingleton<IBattleArgsStore, BattleArgsStore>();
             container.BindSingleton<IBattleModeStore, BattleModeStore>();
             container.BindSingleton<IBattleCompleteStateStore, BattleCompleteStateStore>();
+
+            container.BindSingleton<IItemEffectDatabase, StarterItemEffectDatabase>();
         }
 
         public override Task Bootstrap(IDIResolver resolver)
