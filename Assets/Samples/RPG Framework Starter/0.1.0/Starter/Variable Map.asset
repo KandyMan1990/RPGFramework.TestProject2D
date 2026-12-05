@@ -531,7 +531,22 @@ MonoBehaviour:
       m_Width: 6
       m_Count: 1
       m_DefaultValue: 100
-    m_LastFieldId: 5
+    - m_Id: 6
+      m_Name: Mp
+      m_Width: 6
+      m_Count: 1
+      m_DefaultValue: 30
+    - m_Id: 7
+      m_Name: MaxMp
+      m_Width: 6
+      m_Count: 1
+      m_DefaultValue: 30
+    - m_Id: 8
+      m_Name: Spell
+      m_Width: 8
+      m_Count: 8
+      m_DefaultValue: 0
+    m_LastFieldId: 8
     m_Offset: 96
     m_Description: 'Every playable character, a record each: who it is, whether they have joined, and the game''s own fields beside them. Its count is the game''s, and its defaults a new game''s'
     m_DefaultValue: 0
@@ -552,6 +567,22 @@ MonoBehaviour:
       m_Field: Joined
       m_FieldIndex: 0
       m_Value: 1
+    - m_Index: 0
+      m_Field: Spell
+      m_FieldIndex: 0
+      m_Value: 7893670704380417533
+    - m_Index: 0
+      m_Field: Spell
+      m_FieldIndex: 1
+      m_Value: 9022779262193539011
+    - m_Index: 0
+      m_Field: Spell
+      m_FieldIndex: 2
+      m_Value: 14613655338212328708
+    - m_Index: 1
+      m_Field: Spell
+      m_FieldIndex: 0
+      m_Value: 7893670704380417533
   - m_Id: 50
     m_Name: UseCasePartySlot
     m_Bank: 1
@@ -633,7 +664,7 @@ MonoBehaviour:
       m_Count: 1
       m_DefaultValue: 0
     m_LastFieldId: 2
-    m_Offset: 208
+    m_Offset: 1272
     m_Description: 'The party''s items, a slot each in the player''s order: the item, as its name''s hash, zero for an empty slot, and how many. Its count is the game''s, and its defaults a new game''s items'
     m_DefaultValue: 0
     m_ElementDefaults:

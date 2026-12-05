@@ -11,6 +11,7 @@ using RPGFramework.Core.Dialogue.UI;
 using RPGFramework.Core.Items;
 using RPGFramework.Core.Memory;
 using RPGFramework.Core.SharedTypes;
+using RPGFramework.Core.Spells;
 using RPGFramework.Core.Transitions;
 using RPGFramework.DI;
 using RPGFramework.Field;
@@ -110,6 +111,7 @@ namespace StarterSample
             container.BindSingleton<IBattleCompleteStateStore, BattleCompleteStateStore>();
 
             container.BindSingleton<IItemEffectDatabase, StarterItemEffectDatabase>();
+            container.BindSingleton<ISpellProvider, StarterSpellProvider>();
         }
 
         public override Task Bootstrap(IDIResolver resolver)

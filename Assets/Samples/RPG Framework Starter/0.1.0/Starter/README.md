@@ -42,7 +42,8 @@ As with a new project from a template, a few steps come first:
 | `StarterModuleRouter` | The framework's routes, from `DefaultModuleRouter`, and the splash screen's: on to the title |
 | `Variable Map` | Every variable a framework package requires, with its default |
 | `Item Database`, `Item Icons/` | Five items of three kinds, each kind's placeholder icon, exported to `StreamingAssets/Items.bin` |
-| `Items/` | The code behind the database's own effect, `Battle`, and `StarterItemEffectDatabase`, which holds it by name for the global installer to bind |
+| `Spell Database` | Three spells, Mend, Soothe and Ember, exported to `StreamingAssets/Spells.bin` |
+| `Items/` | The code behind the item database's own effect, `Battle`, and `StarterItemEffectDatabase`, which holds it by name for the global installer to bind; `StarterSpellProvider`, each member's spells |
 | `Starter Input Actions` | A **Player** map for the field and battle — `Movement`, `Confirm`, `Cancel`, `Menu`, the shoulders and triggers, `Start` and `Select` — and the **UI** map the menus and UI Toolkit read, with the menus' `Delete`. Confirm is E or the pad's south button, Enter and Space left free |
 | `Transitions/` | The transition config and database, using Core's fade, and the router's config |
 | `Dialogue/` | The dialogue window, using Core's, and its text styles |
@@ -72,6 +73,13 @@ As with a new project from a template, a few steps come first:
   and an arena, unless a countdown is shown. An effect the database declares with no code refuses every item naming
   it, and the editor says so. Declare a new effect on the database, write its class, and add it to
   `StarterItemEffectDatabase` under the same name.
+- **Spells**: list your game's in the `Spell Database` and press **Export** in its inspector, as for items. Mend and
+  Soothe heal with Core's `Heal`, one member 60 or the whole party 30; Ember is a battle's alone, so the Magic menu
+  greys it. What each member can cast is `StarterSpellProvider`'s: the spells they have learned, each a hash in the
+  `Roster`'s `Spell`, a place each in the order learned, paid for in `Mp` at a cost from its own table — Mend 4, Soothe
+  10, Ember 3. A new game teaches the leader all three and the second member Mend, everyone on 30 MP. A game keeping a
+  stock by place, or working its list out from what a member equips, writes its own `ISpellProvider` in its place. The
+  spells' text keys (`Spells/Mend`, `Spells/MendHelp` and so on) are for your own spreadsheet's `Spells` sheet.
 - **Text**: the menus' localisation keys are in the Menu Sample's installer. Replace them with your own spreadsheet's
   (RPG Framework Localisation's README).
 - **The debug room**: install RPG Framework Debug Room and add `ENABLE_RPG_FRAMEWORK_DEBUG` to a build profile's
