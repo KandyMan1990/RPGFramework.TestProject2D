@@ -8,6 +8,7 @@ using RPGFramework.Core;
 using RPGFramework.Core.Audio;
 using RPGFramework.Core.Databases;
 using RPGFramework.Core.Dialogue.UI;
+using RPGFramework.Core.Equipment;
 using RPGFramework.Core.Items;
 using RPGFramework.Core.Memory;
 using RPGFramework.Core.SharedTypes;
@@ -112,6 +113,7 @@ namespace StarterSample
 
             container.BindSingleton<IItemEffectDatabase, StarterItemEffectDatabase>();
             container.BindSingleton<ISpellProvider, StarterSpellProvider>();
+            container.BindSingleton<IEquipmentProvider, StarterEquipmentProvider>();
         }
 
         public override Task Bootstrap(IDIResolver resolver)

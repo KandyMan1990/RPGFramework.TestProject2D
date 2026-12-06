@@ -546,7 +546,22 @@ MonoBehaviour:
       m_Width: 8
       m_Count: 8
       m_DefaultValue: 0
-    m_LastFieldId: 8
+    - m_Id: 9
+      m_Name: Equipment
+      m_Width: 8
+      m_Count: 3
+      m_DefaultValue: 0
+    - m_Id: 10
+      m_Name: Attack
+      m_Width: 4
+      m_Count: 1
+      m_DefaultValue: 1
+    - m_Id: 11
+      m_Name: Defence
+      m_Width: 4
+      m_Count: 1
+      m_DefaultValue: 1
+    m_LastFieldId: 11
     m_Offset: 96
     m_Description: 'Every playable character, a record each: who it is, whether they have joined, and the game''s own fields beside them. Its count is the game''s, and its defaults a new game''s'
     m_DefaultValue: 0
@@ -583,6 +598,38 @@ MonoBehaviour:
       m_Field: Spell
       m_FieldIndex: 0
       m_Value: 7893670704380417533
+    - m_Index: 0
+      m_Field: Equipment
+      m_FieldIndex: 0
+      m_Value: 16255993021967359730
+    - m_Index: 0
+      m_Field: Equipment
+      m_FieldIndex: 1
+      m_Value: 7421212048062769152
+    - m_Index: 0
+      m_Field: Attack
+      m_FieldIndex: 0
+      m_Value: 5
+    - m_Index: 0
+      m_Field: Defence
+      m_FieldIndex: 0
+      m_Value: 4
+    - m_Index: 1
+      m_Field: Equipment
+      m_FieldIndex: 0
+      m_Value: 5313135445191549915
+    - m_Index: 1
+      m_Field: Equipment
+      m_FieldIndex: 1
+      m_Value: 7421212048062769152
+    - m_Index: 1
+      m_Field: Attack
+      m_FieldIndex: 0
+      m_Value: 4
+    - m_Index: 1
+      m_Field: Defence
+      m_FieldIndex: 0
+      m_Value: 4
   - m_Id: 50
     m_Name: UseCasePartySlot
     m_Bank: 1
@@ -714,4 +761,57 @@ MonoBehaviour:
     m_Description: How many of an item UseCaseItems counted with GET_ITEM_COUNT
     m_DefaultValue: 0
     m_ElementDefaults: []
-  m_LastVariableId: 57
+  - m_Id: 58
+    m_Name: EquipmentInventory
+    m_Bank: 0
+    m_Width: 0
+    m_Count: 100
+    m_Fields:
+    - m_Id: 1
+      m_Name: Item
+      m_Width: 8
+      m_Count: 1
+      m_DefaultValue: 0
+    - m_Id: 2
+      m_Name: Count
+      m_Width: 4
+      m_Count: 1
+      m_DefaultValue: 0
+    m_LastFieldId: 2
+    m_Offset: 2272
+    m_Description: 'The party''s equipment not worn, a slot each: the piece, as its name''s hash, zero for an empty slot, and how many. Its count is the game''s, and its defaults a new game''s equipment'
+    m_DefaultValue: 0
+    m_ElementDefaults:
+    - m_Index: 0
+      m_Field: Item
+      m_FieldIndex: 0
+      m_Value: 12187423393552808664
+    - m_Index: 0
+      m_Field: Count
+      m_FieldIndex: 0
+      m_Value: 1
+    - m_Index: 1
+      m_Field: Item
+      m_FieldIndex: 0
+      m_Value: 5313135445191549915
+    - m_Index: 1
+      m_Field: Count
+      m_FieldIndex: 0
+      m_Value: 1
+    - m_Index: 2
+      m_Field: Item
+      m_FieldIndex: 0
+      m_Value: 13879927350446982021
+    - m_Index: 2
+      m_Field: Count
+      m_FieldIndex: 0
+      m_Value: 1
+    - m_Index: 3
+      m_Field: Item
+      m_FieldIndex: 0
+      m_Value: 7418122226687348176
+    - m_Index: 3
+      m_Field: Count
+      m_FieldIndex: 0
+      m_Value: 1
+  m_LastVariableId: 58
