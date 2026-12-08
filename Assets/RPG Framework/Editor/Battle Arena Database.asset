@@ -14,3 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: RPGFramework.Battle.Editor::RPGFramework.Battle.Editor.BattleArenaDatabaseScriptableObject
   m_Arenas:
   - Prefab: {fileID: 2006793886540600500, guid: 29795741e38564531801ad00f227f114, type: 3}
+  m_ScriptFolder: Assets/Battle
+  m_ScriptNamespace: Test2D.Battle
