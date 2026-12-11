@@ -20,3 +20,4 @@ MonoBehaviour:
   m_Loop: 0
   m_LoopStart: 0
   m_LoopEnd: 0
+  m_SampleRate: 44100
