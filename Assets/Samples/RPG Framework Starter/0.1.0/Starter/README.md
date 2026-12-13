@@ -41,9 +41,10 @@ As with a new project from a template, a few steps come first:
 | `StarterModuleDatabase`, `StarterSceneDatabase` | Each module's id to the interface its scene binds, and that interface to the scene's name |
 | `StarterModuleRouter` | The framework's routes, from `DefaultModuleRouter`, and the splash screen's: on to the title |
 | `Variable Map` | Every variable a framework package requires, with its default |
-| `Item Database`, `Item Icons/` | Five items of three kinds, each kind's placeholder icon, exported to `StreamingAssets/Items.bin` |
+| `Item Database`, `Item Icons/` | Six items of three kinds, each kind's placeholder icon, exported to `StreamingAssets/Items.bin` |
 | `Spell Database` | Three spells, Mend, Soothe and Ember, exported to `StreamingAssets/Spells.bin` |
-| `Items/` | The code behind the item database's own effect, `Battle`, and `StarterItemEffectDatabase`, which holds it by name for the global installer to bind; `StarterSpellProvider`, each member's spells |
+| `Shop Database` | Three shops, GeneralStore, Armoury and MagicShop, exported to `StreamingAssets/Shops.bin` |
+| `Items/` | The code behind the item database's own effect, `Battle`, and `StarterItemEffectDatabase`, which holds it by name for the global installer to bind; `StarterSpellProvider`, each member's spells, kept by `LearnedSpellStore`; `StarterSpellGoods`, which sells them, held by `StarterGoodsProviderDatabase` |
 | `Starter Input Actions` | A **Player** map for the field and battle — `Movement`, `Confirm`, `Cancel`, `Menu`, the shoulders and triggers, `Start` and `Select` — and the **UI** map the menus and UI Toolkit read, with the menus' `Delete`. Confirm is E or the pad's south button, Enter and Space left free |
 | `Transitions/` | The transition config and database, using Core's fade, and the router's config |
 | `Dialogue/` | The dialogue window, using Core's, and its text styles |
@@ -80,6 +81,16 @@ As with a new project from a template, a few steps come first:
   10, Ember 3. A new game teaches the leader all three and the second member Mend, everyone on 30 MP. A game keeping a
   stock by place, or working its list out from what a member equips, writes its own `ISpellProvider` in its place. The
   spells' text keys (`Spells/Mend`, `Spells/MendHelp` and so on) are for your own spreadsheet's `Spells` sheet.
+- **Shops**: list your game's in the `Shop Database` and press **Export** in its inspector, as for items. A ware is
+  picked from what has a price, which each item, piece and spell has on its own entry beside what a shop gives for it;
+  the GateKey and the Horn have neither, so no shop sells or takes them. GeneralStore keeps its Tent off its list until
+  the `Variable Map`'s `RareWares` is on, as a ware's **Shown When** asks. A field's script opens a shop with
+  `OPEN_SHOP`, and no field of the samples does yet. The shops' name keys (`Shops/GeneralStore` and so on) are for your
+  own spreadsheet's `Shops` sheet.
+- **What a shop can sell** beyond items and equipment is an `IGoodsProvider` in `StarterGoodsProviderDatabase`. Here it
+  is spells, in MagicShop: `StarterSpellGoods` sells one to a member the player chooses, who learns it, and refuses a
+  member who knows it or has no place left in `Roster`'s `Spell`. Goods of another kind join the list the same way
+  (RPG Framework Core's README, *Selling spells, and goods of your own*).
 - **Text**: the menus' localisation keys are in the Menu Sample's installer. Replace them with your own spreadsheet's
   (RPG Framework Localisation's README).
 - **The debug room**: install RPG Framework Debug Room and add `ENABLE_RPG_FRAMEWORK_DEBUG` to a build profile's

@@ -12,6 +12,7 @@ using RPGFramework.Core.Equipment;
 using RPGFramework.Core.Items;
 using RPGFramework.Core.Memory;
 using RPGFramework.Core.SharedTypes;
+using RPGFramework.Core.Shops;
 using RPGFramework.Core.Spells;
 using RPGFramework.Core.Transitions;
 using RPGFramework.DI;
@@ -112,8 +113,10 @@ namespace StarterSample
             container.BindSingleton<IBattleCompleteStateStore, BattleCompleteStateStore>();
 
             container.BindSingleton<IItemEffectDatabase, StarterItemEffectDatabase>();
+            container.BindSingleton<ILearnedSpellStore, LearnedSpellStore>();
             container.BindSingleton<ISpellProvider, StarterSpellProvider>();
             container.BindSingleton<IEquipmentProvider, StarterEquipmentProvider>();
+            container.BindSingleton<IGoodsProviderDatabase, StarterGoodsProviderDatabase>();
         }
 
         public override Task Bootstrap(IDIResolver resolver)

@@ -825,4 +825,15 @@ MonoBehaviour:
     m_Description: 'The seconds a dialogue window takes to open, and to close. Only its default is used: the game''s own, zero for at once'
     m_DefaultValue: 1048576000
     m_ElementDefaults: []
-  m_LastVariableId: 59
+  - m_Id: 60
+    m_Name: RareWares
+    m_Bank: 0
+    m_Width: 0
+    m_Count: 1
+    m_Fields: []
+    m_LastFieldId: 0
+    m_Offset: 12
+    m_Description: 'Whether the general store sells what it keeps for a chapter reached: its Tent'
+    m_DefaultValue: 0
+    m_ElementDefaults: []
+  m_LastVariableId: 60

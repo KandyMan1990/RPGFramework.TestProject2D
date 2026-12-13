@@ -3,6 +3,7 @@ using RPGFramework.Core;
 using RPGFramework.Core.Memory;
 using RPGFramework.Core.Spells;
 using RPGFramework.Core.Store;
+using RPGFramework.Hashing;
 
 namespace Test2D.PlayModeTests
 {
@@ -49,6 +50,23 @@ namespace Test2D.PlayModeTests
             IPartyStore party = UseCaseGame.Resolve<IPartyStore>();
 
             party.AddToParty(party.GetCharacter(SECOND));
+        }
+
+        /// <summary>Whether a roster record's member has learned a spell, by its name.</summary>
+        internal static bool Knows(int record, string spell)
+        {
+            ISpellProvider provider = Provider;
+            ulong          name     = Fnv1a64.Hash(spell);
+
+            for (int place = 0; place < provider.GetPlaceCount(record); place++)
+            {
+                if (provider.GetSpell(record, place) == name)
+                {
+                    return true;
+                }
+            }
+
+            return false;
         }
 
         /// <summary>The number each place of a roster record's list shows, an empty place's empty, joined by commas.</summary>
