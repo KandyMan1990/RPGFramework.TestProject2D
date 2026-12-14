@@ -561,9 +561,14 @@ MonoBehaviour:
       m_Width: 4
       m_Count: 1
       m_DefaultValue: 1
-    m_LastFieldId: 11
+    - m_Id: 12
+      m_Name: Locked
+      m_Width: 0
+      m_Count: 1
+      m_DefaultValue: 0
+    m_LastFieldId: 12
     m_Offset: 96
-    m_Description: 'Every playable character, a record each: who it is, whether they have joined, and the game''s own fields beside them. Its count is the game''s, and its defaults a new game''s'
+    m_Description: 'Every playable character, a record each: who it is, whether they have joined, whether party select keeps them where they are, and the game''s own fields beside them. Its count is the game''s, and its defaults a new game''s'
     m_DefaultValue: 0
     m_ElementDefaults:
     - m_Index: 0
@@ -836,4 +841,26 @@ MonoBehaviour:
     m_Description: 'Whether the general store sells what it keeps for a chapter reached: its Tent'
     m_DefaultValue: 0
     m_ElementDefaults: []
-  m_LastVariableId: 60
+  - m_Id: 61
+    m_Name: PartySelectEnabled
+    m_Bank: 1
+    m_Width: 0
+    m_Count: 1
+    m_Fields: []
+    m_LastFieldId: 0
+    m_Offset: 67
+    m_Description: 'Whether the party menu offers party select. Its default is the game''s policy: false to change the party only where a script allows it, true to change it anywhere'
+    m_DefaultValue: 0
+    m_ElementDefaults: []
+  - m_Id: 62
+    m_Name: PartyMayBeShort
+    m_Bank: 1
+    m_Width: 0
+    m_Count: 1
+    m_Fields: []
+    m_LastFieldId: 0
+    m_Offset: 76
+    m_Description: 'Whether party select may be left with a slot empty that a member out of the party could fill. Only its default is used: the game''s policy, false to fill the party as far as its members allow'
+    m_DefaultValue: 1
+    m_ElementDefaults: []
+  m_LastVariableId: 62

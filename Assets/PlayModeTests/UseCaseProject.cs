@@ -35,6 +35,12 @@ namespace Test2D.PlayModeTests
         internal const int RESERVE_RECORD = 2;
         internal const int RESERVE_PLACE  = 2;
 
+        // UseCasePartySelect's member left out of the party, first in the reserve, and where UseCaseCharacterLocked's locked
+        // character, the second, is in party select: out of the party, first in the reserve.
+        internal const string RESERVE_CHARACTER = "TestCharacterBartz";
+        internal const bool   LOCKED_IN_RESERVE = true;
+        internal const int    LOCKED_PLACE      = 0;
+
         // Which way an entity faces, as GET_ENTITY_DIRECTION reads it: a 2D turn is anticlockwise from up the screen.
         internal const float FACING_RIGHT  = -90f;
         internal const float MARKER_FACING = 180f;
