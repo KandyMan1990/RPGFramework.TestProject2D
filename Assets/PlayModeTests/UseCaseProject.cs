@@ -53,6 +53,9 @@ namespace Test2D.PlayModeTests
         // Whether the Item menu lists key items apart, under an entry of their own after Sort.
         internal static bool KeyItemsApart => false;
 
+        // Whether UseCaseNameEntry names a pet before the first character.
+        internal static bool NamesAPet => false;
+
         // Where UseCaseScrollToPoint scrolls the view.
         internal static Vector3 ScrollPoint => new Vector3(-7.4f, 6.5f, 0f);
     }
