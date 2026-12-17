@@ -38,7 +38,7 @@ As with a new project from a template, a few steps come first:
 | --- | --- |
 | `Entry Point` | The first scene: builds the framework from the global installer and enters the splash screen |
 | `Starter Global Installer` | Everything the framework asks the game for, and the stores the modules share |
-| `StarterModuleDatabase`, `StarterSceneDatabase` | Each module's id to the interface its scene binds, and that interface to the scene's name |
+| `StarterModuleDatabase` | Each module's id to the interface its scene binds, and the scene's name |
 | `StarterModuleRouter` | The framework's routes, from `DefaultModuleRouter`, and the splash screen's: on to the title |
 | `Variable Map` | Every variable a framework package requires, with its default |
 | `Item Database`, `Item Icons/` | Six items of three kinds, each kind's placeholder icon, exported to `StreamingAssets/Items.bin` |

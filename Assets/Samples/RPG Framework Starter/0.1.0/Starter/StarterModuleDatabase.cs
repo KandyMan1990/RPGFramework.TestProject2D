@@ -14,19 +14,22 @@ using StarterSample.SplashScreen;
 
 namespace StarterSample
 {
-    /// <summary>Each module's id to the interface its scene binds it as. Add a module of your own here.</summary>
+    /// <summary>
+    /// Each module's id to the interface its scene binds it as, and the scene's name. The scenes are the module samples';
+    /// every one must be in the build's scene list. Add a module of your own here.
+    /// </summary>
     internal sealed class StarterModuleDatabase : IModuleDatabase
     {
-        Type IModuleDatabase.GetModuleType(byte moduleId)
+        ModuleDefinition IModuleDatabase.GetModule(byte moduleId)
         {
             return moduleId switch
                    {
-                       FieldConstants.MODULE_ID        => typeof(IFieldModule),
-                       MenuConstants.MODULE_ID         => typeof(IMenuModule),
-                       BattleConstants.MODULE_ID       => typeof(IBattleModule),
-                       SplashScreenConstants.MODULE_ID => typeof(ISplashScreenModule),
+                       FieldConstants.MODULE_ID        => new ModuleDefinition(typeof(IFieldModule), "FieldModule"),
+                       MenuConstants.MODULE_ID         => new ModuleDefinition(typeof(IMenuModule), "MenuModule"),
+                       BattleConstants.MODULE_ID       => new ModuleDefinition(typeof(IBattleModule), "BattleModule"),
+                       SplashScreenConstants.MODULE_ID => new ModuleDefinition(typeof(ISplashScreenModule), "SplashScreenModule"),
 #if ENABLE_RPG_FRAMEWORK_DEBUG
-                       DebugRoomConstants.MODULE_ID    => typeof(IDebugRoomModule),
+                       DebugRoomConstants.MODULE_ID    => new ModuleDefinition(typeof(IDebugRoomModule), "DebugRoomModule"),
 #endif
                        _                               => throw new ArgumentOutOfRangeException(nameof(moduleId), moduleId, null)
                    };

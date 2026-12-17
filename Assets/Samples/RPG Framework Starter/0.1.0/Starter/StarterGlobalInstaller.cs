@@ -99,7 +99,6 @@ namespace StarterSample
             container.BindSingletonFromInstance<ICharacterDatabase>(m_CharacterDatabase);
 
             container.BindSingleton<IModuleDatabase, StarterModuleDatabase>();
-            container.BindSingleton<ISceneDatabase, StarterSceneDatabase>();
             container.BindSingleton<IDefaultModuleRouter, DefaultModuleRouter>();
             container.BindSingleton<IModuleRouter, StarterModuleRouter>();
 
