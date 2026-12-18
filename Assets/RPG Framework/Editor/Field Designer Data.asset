@@ -85,7 +85,8 @@ MonoBehaviour:
       LocationName: 
       ExitTransition: 
       EntryTransition: 
-    m_ExportedLayoutHash: 11757448102182000518
-    m_ExportedOpCodeHash: 18258785926669035003
+    m_ExportedLayoutHash: 13955416283069356640
+    m_ExportedOpCodeHash: 328073098861537750
+    m_ExportedCodexHash: 7313915244242080060
     m_ScriptFolder: Assets/Field
     m_ScriptNamespace: Test2D.Field
