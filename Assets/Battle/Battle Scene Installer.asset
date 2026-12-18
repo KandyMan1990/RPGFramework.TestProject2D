@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Test2D.Battle::Test2D.Battle.BattleSceneInstaller
   m_AudioProvider: {fileID: 11400000, guid: e10678becaacb41809c661e17d47df2c, type: 2}
   m_Encounters: {fileID: 11400000, guid: fed243d2f12b3416b994c77811c532f6, type: 2}
+  m_EnemyGroups: {fileID: 11400000, guid: 2425fa0c757924ae6b7549038abc441a, type: 2}

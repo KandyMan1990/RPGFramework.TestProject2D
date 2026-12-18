@@ -30,11 +30,20 @@ namespace Test2D.PlayModeTests
         internal const string UNJOINED_CHARACTER = "TestCharacterBartz";
         internal const string ITEM_COUNT         = "UseCaseItemCount";
 
-        // UseCaseCodex's entry, the element of its category's array it keeps its state in, and where the script reads it.
-        internal const string CODEX_ENTRY   = "Arrival";
-        internal const string CODEX_ARRAY   = "CodexJournal";
-        internal const int    CODEX_ELEMENT = 0;
-        internal const string CODEX_STATE   = "UseCaseCodexState";
+        // UseCaseCodex's entry, its category, the element of the category's array it keeps its state in, and where the
+        // script reads it.
+        internal const string CODEX_ENTRY    = "Arrival";
+        internal const string CODEX_CATEGORY = "Journal";
+        internal const string CODEX_ARRAY    = "CodexJournal";
+        internal const int    CODEX_ELEMENT  = 0;
+        internal const string CODEX_STATE    = "UseCaseCodexState";
+
+        // The bestiary, its array, and the element and row of Slime, every enemy of the Slimes the battle use cases fight:
+        // the first entry, listed first, as the bestiary lists every place.
+        internal const string BESTIARY       = "Bestiary";
+        internal const string BESTIARY_ARRAY = "CodexBestiary";
+        internal const int    SLIME_ELEMENT  = 0;
+        internal const int    SLIME_ROW      = 0;
 
         // UseCaseItemUse's member out of the party: the unjoined character, roster record 2, joined after the second
         // character and shown third among the Item menu's members.
