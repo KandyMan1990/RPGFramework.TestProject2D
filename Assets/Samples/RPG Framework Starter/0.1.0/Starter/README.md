@@ -41,9 +41,12 @@ As with a new project from a template, a few steps come first:
 | `StarterModuleDatabase` | Each module's id to the interface its scene binds, and the scene's name |
 | `StarterModuleRouter` | The framework's routes, from `DefaultModuleRouter`, and the splash screen's: on to the title |
 | `Variable Map` | Every variable a framework package requires, with its default |
+| `Character Database` | The party's three characters, `Knight`, `Mage` and `Ranger`, each with its name's key in the `Characters` sheet |
 | `Item Database`, `Item Icons/` | Six items of three kinds, each kind's placeholder icon, exported to `StreamingAssets/Items.bin` |
 | `Spell Database` | Three spells, Mend, Soothe and Ember, exported to `StreamingAssets/Spells.bin` |
+| `Equipment Database`, `Equipment Icons/` | Its slots and kinds, and six pieces from the Bronze Sword to the Charm, exported to `StreamingAssets/Equipment.bin` |
 | `Shop Database` | Three shops, GeneralStore, Armoury and MagicShop, exported to `StreamingAssets/Shops.bin` |
+| `Codex Database` | A Journal and a Bestiary, Arrival and the three enemies, their states in the map's `CodexJournal` and `CodexBestiary`, exported to `StreamingAssets/Codex.bin` |
 | `Items/` | The code behind the item database's own effect, `Battle`, and `StarterItemEffectDatabase`, which holds it by name for the global installer to bind; `StarterSpellProvider`, each member's spells, kept by `LearnedSpellStore`; `StarterSpellGoods`, which sells them, held by `StarterGoodsProviderDatabase` |
 | `Starter Input Actions` | A **Player** map for the field and battle — `Movement`, `Confirm`, `Cancel`, `Menu`, the shoulders and triggers, `Start` and `Select` — and the **UI** map the menus and UI Toolkit read, with the menus' `Delete`. Confirm is E or the pad's south button, Enter and Space left free |
 | `Transitions/` | The transition config and database, using Core's fade, and the router's config |

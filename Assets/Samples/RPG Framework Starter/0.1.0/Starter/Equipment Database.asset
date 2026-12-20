@@ -49,7 +49,7 @@ MonoBehaviour:
     m_Price: 180
     m_SellPrice: 90
     m_WornBy:
-    - TestCharacterTerra
+    - Knight
   - m_Name: IronSword
     m_NameKey: Equipment/IronSword
     m_DescriptionKey: Equipment/IronSwordHelp
@@ -57,7 +57,7 @@ MonoBehaviour:
     m_Price: 900
     m_SellPrice: 450
     m_WornBy:
-    - TestCharacterTerra
+    - Knight
   - m_Name: OakRod
     m_NameKey: Equipment/OakRod
     m_DescriptionKey: Equipment/OakRodHelp
@@ -65,7 +65,7 @@ MonoBehaviour:
     m_Price: 360
     m_SellPrice: 180
     m_WornBy:
-    - TestCharacterLocke
+    - Mage
   - m_Name: LeatherVest
     m_NameKey: Equipment/LeatherVest
     m_DescriptionKey: Equipment/LeatherVestHelp

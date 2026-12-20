@@ -13,12 +13,12 @@ MonoBehaviour:
   m_Name: Character Database
   m_EditorClassIdentifier: RPGFramework.Core::RPGFramework.Core.Databases.CharacterDatabase
   m_Characters:
-  - m_Name: TestCharacterTerra
-    m_NameKey: Characters/TestCharacterTerra
+  - m_Name: Knight
+    m_NameKey: Characters/Knight
     m_Portrait: {fileID: 0}
-  - m_Name: TestCharacterLocke
-    m_NameKey: Characters/TestCharacterLocke
+  - m_Name: Mage
+    m_NameKey: Characters/Mage
     m_Portrait: {fileID: 0}
-  - m_Name: TestCharacterBartz
-    m_NameKey: Characters/TestCharacterBartz
+  - m_Name: Ranger
+    m_NameKey: Characters/Ranger
     m_Portrait: {fileID: 0}

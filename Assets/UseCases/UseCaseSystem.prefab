@@ -10248,7 +10248,7 @@ MonoBehaviour:
     m_Scripts:
     - m_Type: 0
       m_Name: 
-      m_Text: 'SET_PARTY_CHARACTER TestCharacterTerra
+      m_Text: 'SET_PARTY_CHARACTER Knight
 
         VISIBILITY true
 
@@ -10490,9 +10490,9 @@ MonoBehaviour:
       m_Slot: 0
     - m_Type: 3
       m_Name: Talk
-      m_Text: 'SET_PARTY TestCharacterTerra
+      m_Text: 'SET_PARTY Knight
 
-        ADD_TO_PARTY TestCharacterLocke
+        ADD_TO_PARTY Mage
 
         RETURN'
       m_Slot: 0
@@ -10506,9 +10506,9 @@ MonoBehaviour:
       m_Slot: 0
     - m_Type: 3
       m_Name: Talk
-      m_Text: 'SET_PARTY TestCharacterTerra TestCharacterLocke
+      m_Text: 'SET_PARTY Knight Mage
 
-        REMOVE_FROM_PARTY TestCharacterLocke
+        REMOVE_FROM_PARTY Mage
 
         RETURN'
       m_Slot: 0
@@ -10522,7 +10522,7 @@ MonoBehaviour:
       m_Slot: 0
     - m_Type: 3
       m_Name: Talk
-      m_Text: 'SET_PARTY TestCharacterLocke TestCharacterTerra
+      m_Text: 'SET_PARTY Mage Knight
 
         RETURN'
       m_Slot: 0
@@ -10536,9 +10536,9 @@ MonoBehaviour:
       m_Slot: 0
     - m_Type: 3
       m_Name: Talk
-      m_Text: 'SET_PARTY TestCharacterTerra TestCharacterLocke
+      m_Text: 'SET_PARTY Knight Mage
 
-        GET_PARTY_SLOT TestCharacterLocke $UseCasePartySlot
+        GET_PARTY_SLOT Mage $UseCasePartySlot
 
         RETURN'
       m_Slot: 0
@@ -10552,9 +10552,9 @@ MonoBehaviour:
       m_Slot: 0
     - m_Type: 3
       m_Name: Talk
-      m_Text: 'SET_PARTY TestCharacterTerra TestCharacterLocke TestCharacterBartz
+      m_Text: 'SET_PARTY Knight Mage Ranger
 
-        SET_CHARACTER_JOINED TestCharacterLocke false
+        SET_CHARACTER_JOINED Mage false
 
         RETURN'
       m_Slot: 0
@@ -10568,9 +10568,9 @@ MonoBehaviour:
       m_Slot: 0
     - m_Type: 3
       m_Name: Talk
-      m_Text: 'SET_CHARACTER_JOINED TestCharacterBartz true
+      m_Text: 'SET_CHARACTER_JOINED Ranger true
 
-        GET_CHARACTER_JOINED TestCharacterBartz $UseCaseCharacterJoined
+        GET_CHARACTER_JOINED Ranger $UseCaseCharacterJoined
 
         RETURN'
       m_Slot: 0
@@ -10604,11 +10604,11 @@ MonoBehaviour:
       m_Name: Talk
       m_Text: 'SET_UINT $Roster[0].Hp 1
 
-        SET_CHARACTER_JOINED TestCharacterLocke true
+        SET_CHARACTER_JOINED Mage true
 
         SET_UINT $Roster[1].Hp 0
 
-        SET_CHARACTER_JOINED TestCharacterBartz true
+        SET_CHARACTER_JOINED Ranger true
 
         SET_UINT $Roster[2].Hp 1
 
@@ -10632,7 +10632,7 @@ MonoBehaviour:
       m_Slot: 0
     - m_Type: 3
       m_Name: Talk
-      m_Text: 'SET_CHARACTER_JOINED TestCharacterLocke true
+      m_Text: 'SET_CHARACTER_JOINED Mage true
 
         PARTY_SELECT_ACCESSIBILITY true
 
@@ -10648,11 +10648,11 @@ MonoBehaviour:
       m_Slot: 0
     - m_Type: 3
       m_Name: Talk
-      m_Text: 'SET_CHARACTER_JOINED TestCharacterLocke true
+      m_Text: 'SET_CHARACTER_JOINED Mage true
 
-        SET_CHARACTER_JOINED TestCharacterBartz true
+        SET_CHARACTER_JOINED Ranger true
 
-        SET_CHARACTER_LOCKED TestCharacterLocke true
+        SET_CHARACTER_LOCKED Mage true
 
         OPEN_PARTY_SELECT
 

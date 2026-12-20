@@ -23016,7 +23016,7 @@ MonoBehaviour:
     m_Scripts:
     - m_Type: 0
       m_Name: 
-      m_Text: 'SET_PARTY_CHARACTER TestCharacterTerra
+      m_Text: 'SET_PARTY_CHARACTER Knight
 
         VISIBILITY true
 
@@ -23570,7 +23570,7 @@ MonoBehaviour:
     m_Scripts:
     - m_Type: 0
       m_Name: 
-      m_Text: 'SET_PARTY_CHARACTER TestCharacterBartz
+      m_Text: 'SET_PARTY_CHARACTER Ranger
 
         VISIBILITY true
 
@@ -23580,7 +23580,7 @@ MonoBehaviour:
       m_Slot: 0
     - m_Type: 3
       m_Name: Talk
-      m_Text: 'SET_PARTY TestCharacterBartz
+      m_Text: 'SET_PARTY Ranger
 
         RETURN'
       m_Slot: 0

@@ -25,9 +25,9 @@ namespace Test2D.PlayModeTests
         internal const string IN_RANGE        = "UseCaseInRange";
         internal const string PARTY_SLOT         = "UseCasePartySlot";
         internal const string CHARACTER_JOINED   = "UseCaseCharacterJoined";
-        internal const string FIRST_CHARACTER    = "TestCharacterTerra";
-        internal const string SECOND_CHARACTER   = "TestCharacterLocke";
-        internal const string UNJOINED_CHARACTER = "TestCharacterBartz";
+        internal const string FIRST_CHARACTER    = "Knight";
+        internal const string SECOND_CHARACTER   = "Mage";
+        internal const string UNJOINED_CHARACTER = "Ranger";
         internal const string ITEM_COUNT         = "UseCaseItemCount";
 
         // UseCaseCodex's entry, its category, the element of the category's array it keeps its state in, and where the
@@ -52,7 +52,7 @@ namespace Test2D.PlayModeTests
 
         // UseCasePartySelect's member left out of the party, first in the reserve, and where UseCaseCharacterLocked's locked
         // character, the second, is in party select: out of the party, first in the reserve.
-        internal const string RESERVE_CHARACTER = "TestCharacterBartz";
+        internal const string RESERVE_CHARACTER = "Ranger";
         internal const bool   LOCKED_IN_RESERVE = true;
         internal const int    LOCKED_PLACE      = 0;
 

@@ -10112,7 +10112,7 @@ MonoBehaviour:
     m_Scripts:
     - m_Type: 0
       m_Name: 
-      m_Text: 'SET_PARTY_CHARACTER TestCharacterTerra
+      m_Text: 'SET_PARTY_CHARACTER Knight
 
         VISIBILITY true
 
@@ -10416,9 +10416,9 @@ MonoBehaviour:
       m_Name: Talk
       m_Text: 'ADD_MONEY 1000
 
-        SET_CHARACTER_JOINED TestCharacterLocke true
+        SET_CHARACTER_JOINED Mage true
 
-        SET_CHARACTER_JOINED TestCharacterBartz true
+        SET_CHARACTER_JOINED Ranger true
 
         OPEN_SHOP MagicShop
 
@@ -10436,7 +10436,7 @@ MonoBehaviour:
       m_Name: Talk
       m_Text: 'ADD_MONEY 1000
 
-        SET_CHARACTER_JOINED TestCharacterLocke true
+        SET_CHARACTER_JOINED Mage true
 
         OPEN_SHOP Armoury
 
@@ -10452,9 +10452,9 @@ MonoBehaviour:
       m_Slot: 0
     - m_Type: 3
       m_Name: Talk
-      m_Text: 'SET_PARTY TestCharacterTerra TestCharacterLocke
+      m_Text: 'SET_PARTY Knight Mage
 
-        SET_CHARACTER_JOINED TestCharacterBartz true
+        SET_CHARACTER_JOINED Ranger true
 
         OPEN_PARTY_SELECT
 
@@ -10472,7 +10472,7 @@ MonoBehaviour:
       m_Slot: 0
     - m_Type: 3
       m_Name: Talk
-      m_Text: 'OPEN_NAME_ENTRY TestCharacterTerra
+      m_Text: 'OPEN_NAME_ENTRY Knight
 
         ADD_MONEY 1
 

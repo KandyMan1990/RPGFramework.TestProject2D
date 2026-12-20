@@ -16636,7 +16636,7 @@ MonoBehaviour:
     m_Scripts:
     - m_Type: 0
       m_Name: 
-      m_Text: 'SET_PARTY_CHARACTER TestCharacterTerra
+      m_Text: 'SET_PARTY_CHARACTER Knight
 
         VISIBILITY true
 
@@ -16722,7 +16722,7 @@ MonoBehaviour:
     m_Scripts:
     - m_Type: 0
       m_Name: 
-      m_Text: 'SET_PARTY_CHARACTER TestCharacterLocke
+      m_Text: 'SET_PARTY_CHARACTER Mage
 
         VISIBILITY true
 
@@ -16752,7 +16752,7 @@ MonoBehaviour:
     m_Scripts:
     - m_Type: 0
       m_Name: 
-      m_Text: 'SET_PARTY_CHARACTER TestCharacterBartz
+      m_Text: 'SET_PARTY_CHARACTER Ranger
 
         VISIBILITY true
 
@@ -16776,7 +16776,7 @@ MonoBehaviour:
     m_Scripts:
     - m_Type: 0
       m_Name: 
-      m_Text: 'SET_PARTY TestCharacterTerra TestCharacterLocke TestCharacterBartz
+      m_Text: 'SET_PARTY Knight Mage Ranger
 
         RETURN'
       m_Slot: 0
