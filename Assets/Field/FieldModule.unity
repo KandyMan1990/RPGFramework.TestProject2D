@@ -435,6 +435,7 @@ MonoBehaviour:
   m_FootstepSound: 0
   m_LadderSound: 0
   m_FootstepFarDistance: 30
+  m_PauseText: Pause/Pause
   m_EncounterConfig: {fileID: 11400000, guid: 85a50c017162b43868aa4f6a18f2337d, type: 2}
 --- !u!114 &449652878
 MonoBehaviour:
