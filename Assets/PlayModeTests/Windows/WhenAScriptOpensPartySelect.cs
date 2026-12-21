@@ -7,7 +7,7 @@ namespace Test2D.PlayModeTests.Windows
 {
     /// <summary>
     /// UseCasePartySelect: talked to, `SET_PARTY` the first and second characters, the third joining, out of the party,
-    /// `OPEN_PARTY_SELECT`, then `ADD_MONEY 1`. The Starter allows a party short of its four slots.
+    /// `OPEN_MENU PartySelect`, then `ADD_MONEY 1`. The Starter allows a party short of its four slots.
     /// </summary>
     [PrebuildSetup("Test2D.PlayModeTests.Editor.UseCaseBundles")]
     internal sealed class WhenAScriptOpensPartySelect

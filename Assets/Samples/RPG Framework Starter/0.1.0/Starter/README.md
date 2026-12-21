@@ -88,7 +88,7 @@ As with a new project from a template, a few steps come first:
   picked from what has a price, which each item, piece and spell has on its own entry beside what a shop gives for it;
   the GateKey and the Horn have neither, so no shop sells or takes them. GeneralStore keeps its Tent off its list until
   the `Variable Map`'s `RareWares` is on, as a ware's **Shown When** asks. A field's script opens a shop with
-  `OPEN_SHOP`, and no field of the samples does yet. The shops' name keys (`Shops/GeneralStore` and so on) are for your
+  `OPEN_MENU Shop` and the shop's name, and no field of the samples does yet. The shops' name keys (`Shops/GeneralStore` and so on) are for your
   own spreadsheet's `Shops` sheet.
 - **What a shop can sell** beyond items and equipment is an `IGoodsProvider` in `StarterGoodsProviderDatabase`. Here it
   is spells, in MagicShop: `StarterSpellGoods` sells one to a member the player chooses, who learns it, and refuses a

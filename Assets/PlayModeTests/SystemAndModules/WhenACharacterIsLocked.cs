@@ -6,7 +6,7 @@ namespace Test2D.PlayModeTests.SystemAndModules
 {
     /// <summary>
     /// UseCaseCharacterLocked: talked to, the second and third characters joining, `SET_CHARACTER_LOCKED` the second, out
-    /// of the party, then `OPEN_PARTY_SELECT`.
+    /// of the party, then `OPEN_MENU PartySelect`.
     /// </summary>
     [PrebuildSetup("Test2D.PlayModeTests.Editor.UseCaseBundles")]
     internal sealed class WhenACharacterIsLocked

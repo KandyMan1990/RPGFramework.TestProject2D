@@ -6,7 +6,7 @@ using UnityEngine.TestTools;
 namespace Test2D.PlayModeTests.Windows
 {
     /// <summary>
-    /// UseCaseNameEntry: talked to, `OPEN_NAME_ENTRY` the first character, then `ADD_MONEY 1`.
+    /// UseCaseNameEntry: talked to, `OPEN_MENU NameEntry` the first character, then `ADD_MONEY 1`.
     /// </summary>
     [PrebuildSetup("Test2D.PlayModeTests.Editor.UseCaseBundles")]
     internal sealed class WhenAScriptOpensNameEntry

@@ -9671,6 +9671,70 @@ MonoBehaviour:
   m_EditorClassIdentifier: RPGFramework.Field::RPGFramework.Field.FieldInteractionTrigger
   m_InteractionAngle: 360
   m_InteractionRange: 1
+--- !u!1 &3680731524675295502
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 720205852134636905}
+  - component: {fileID: 759350262380424060}
+  - component: {fileID: 2680075890414642216}
+  m_Layer: 0
+  m_Name: UseCasePartyMenu21
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &720205852134636905
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3680731524675295502}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -6.5, y: -1.3, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3368177689867007130}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &759350262380424060
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3680731524675295502}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f85c769e257741268e23f4906855624b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: RPGFramework.Field::RPGFramework.Field.FieldEntity
+  m_VisibleObject: {fileID: 0}
+  m_Head: {fileID: 0}
+  m_FirstFootDown: 0
+  m_SecondFootDown: 0.5
+  m_RaisesAnimationEvents: 0
+--- !u!114 &2680075890414642216
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3680731524675295502}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc75dbce07184c60b898d17408700dc2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: RPGFramework.Field::RPGFramework.Field.FieldInteractionTrigger
+  m_InteractionAngle: 360
+  m_InteractionRange: 1
 --- !u!1 &3701352450351452248
 GameObject:
   m_ObjectHideFlags: 0
@@ -10090,6 +10154,8 @@ Transform:
   - {fileID: 1963367413532092689}
   - {fileID: 6341616264611130489}
   - {fileID: 3413137350818822096}
+  - {fileID: 1271524863722944136}
+  - {fileID: 720205852134636905}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &2709436143494567137
@@ -10268,7 +10334,7 @@ MonoBehaviour:
       m_Slot: 0
     - m_Type: 3
       m_Name: Talk
-      m_Text: 'OPEN_SAVE_MENU
+      m_Text: 'OPEN_MENU Save
 
         ADD_MONEY 1
 
@@ -10398,7 +10464,7 @@ MonoBehaviour:
 
         SHOW_DIALOGUE_AT 0 UseCases/Line 300 400 true
 
-        OPEN_SHOP GeneralStore
+        OPEN_MENU Shop GeneralStore
 
         ADD_MONEY 1
 
@@ -10420,7 +10486,7 @@ MonoBehaviour:
 
         SET_CHARACTER_JOINED Ranger true
 
-        OPEN_SHOP MagicShop
+        OPEN_MENU Shop MagicShop
 
         RETURN'
       m_Slot: 0
@@ -10438,7 +10504,7 @@ MonoBehaviour:
 
         SET_CHARACTER_JOINED Mage true
 
-        OPEN_SHOP Armoury
+        OPEN_MENU Shop Armoury
 
         RETURN'
       m_Slot: 0
@@ -10456,7 +10522,7 @@ MonoBehaviour:
 
         SET_CHARACTER_JOINED Ranger true
 
-        OPEN_PARTY_SELECT
+        OPEN_MENU PartySelect
 
         ADD_MONEY 1
 
@@ -10472,7 +10538,7 @@ MonoBehaviour:
       m_Slot: 0
     - m_Type: 3
       m_Name: Talk
-      m_Text: 'OPEN_NAME_ENTRY Knight
+      m_Text: 'OPEN_MENU NameEntry Knight
 
         ADD_MONEY 1
 
@@ -10491,6 +10557,26 @@ MonoBehaviour:
       m_Text: 'SET_CODEX_STATE Arrival 1
 
         GET_CODEX_STATE Arrival $UseCaseCodexState
+
+        RETURN'
+      m_Slot: 0
+  - m_EntityId: 21
+    m_Name: UseCasePartyMenu21
+    m_Body: {fileID: 759350262380424060}
+    m_Scripts:
+    - m_Type: 0
+      m_Name: 
+      m_Text: RETURN
+      m_Slot: 0
+    - m_Type: 3
+      m_Name: Talk
+      m_Text: 'MAIN_MENU_ACCESSIBILITY false
+
+        OPEN_MENU Party
+
+        MAIN_MENU_ACCESSIBILITY true
+
+        ADD_MONEY 1
 
         RETURN'
       m_Slot: 0
@@ -10651,6 +10737,51 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: RPGFramework.Field::RPGFramework.Field.SpawnPoint
   m_Id: 9
+--- !u!1 &5831533089252043297
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1271524863722944136}
+  - component: {fileID: 5708561597281306019}
+  m_Layer: 0
+  m_Name: SpawnPoint20
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1271524863722944136
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5831533089252043297}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -6.5, y: -2, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3368177689867007130}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5708561597281306019
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5831533089252043297}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6123fe1503884b1aa33b6593f1353303, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: RPGFramework.Field::RPGFramework.Field.SpawnPoint
+  m_Id: 20
 --- !u!1 &6001585650821754191
 GameObject:
   m_ObjectHideFlags: 0

@@ -10654,7 +10654,7 @@ MonoBehaviour:
 
         SET_CHARACTER_LOCKED Mage true
 
-        OPEN_PARTY_SELECT
+        OPEN_MENU PartySelect
 
         RETURN'
       m_Slot: 0
