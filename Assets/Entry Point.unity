@@ -285,7 +285,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b4b86f65c17504f75b5c16cef2387987, type: 3}
   m_Name: 
   m_EditorClassIdentifier: StarterSample::StarterSample.EntryPoint
-  m_GlobalInstaller: {fileID: 11400000, guid: deb23b0b7e8964211b1ef7047e443b6f, type: 2}
+  m_GlobalInstaller: {fileID: 11400000, guid: 9da570779e2e944d78875994b9c68817, type: 2}
 --- !u!4 &1653576740
 Transform:
   m_ObjectHideFlags: 0

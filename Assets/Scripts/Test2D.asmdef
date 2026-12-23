@@ -1,0 +1,17 @@
+{
+    "name": "Test2D",
+    "rootNamespace": "Test2D",
+    "references": [
+        "RPGFramework.Core",
+        "RPGFramework.DI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

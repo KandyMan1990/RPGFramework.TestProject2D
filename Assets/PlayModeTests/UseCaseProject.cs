@@ -8,7 +8,7 @@ namespace Test2D.PlayModeTests
     /// </summary>
     internal static class UseCaseProject
     {
-        internal const string GAME_INSTALLER = "Assets/Global Installer.asset";
+        internal const string GAME_INSTALLER = "Assets/Test2D Global Installer.asset";
         internal const string ACTIONS        = "Assets/Samples/RPG Framework Starter/0.1.0/Starter/Starter Input Actions.inputactions";
         internal const string CONFIRM        = "Player/Confirm";
         internal const string BATTLE_CANCEL  = "Player/Cancel";

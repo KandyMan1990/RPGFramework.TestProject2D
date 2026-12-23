@@ -65,6 +65,8 @@ namespace Test2D.Field
 					new string[]
 					{
 						"UseCases",
+						"Items",
+						"Characters",
 					},
 					0UL,
 					0UL,

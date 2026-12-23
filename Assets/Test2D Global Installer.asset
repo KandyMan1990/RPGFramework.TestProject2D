@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0be7cfe40f6274969890c5630b9920b1, type: 3}
+  m_Name: Test2D Global Installer
+  m_EditorClassIdentifier: Test2D::Test2D.Test2DGlobalInstaller
+  m_Starter: {fileID: 11400000, guid: deb23b0b7e8964211b1ef7047e443b6f, type: 2}

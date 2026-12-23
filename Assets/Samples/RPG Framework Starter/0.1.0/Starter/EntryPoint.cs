@@ -1,5 +1,6 @@
 using System.Threading.Tasks;
 using RPGFramework.Core;
+using RPGFramework.DI;
 using StarterSample.SplashScreen;
 using UnityEngine;
 
@@ -9,7 +10,7 @@ namespace StarterSample
     internal sealed class EntryPoint : MonoBehaviour
     {
         [SerializeField]
-        private StarterGlobalInstaller m_GlobalInstaller;
+        private GlobalInstallerBase m_GlobalInstaller;
 
         private void Start()
         {

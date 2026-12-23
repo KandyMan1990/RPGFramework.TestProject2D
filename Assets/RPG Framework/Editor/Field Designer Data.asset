@@ -42,6 +42,8 @@ MonoBehaviour:
     - Prefab: {fileID: 5008870967991959125, guid: 1bd58cbf8d1e74369b3dd1f17c862a97, type: 3}
       LocalisationSheets:
       - {fileID: 11400000, guid: 2621c9b2ce5d44471b7e08005e48d117, type: 2}
+      - {fileID: 11400000, guid: ce75441894da74149920dc03e4d6cba8, type: 2}
+      - {fileID: 11400000, guid: dcaad0d69ef43417e928b33d469e8f2d, type: 2}
       LocationName: 
       ExitTransition: 
       EntryTransition: 
