@@ -11155,7 +11155,9 @@ MonoBehaviour:
     m_Scripts:
     - m_Type: 0
       m_Name: 
-      m_Text: 'SET_PARTY_CHARACTER Knight
+      m_Text: 'STOP_MUSIC
+
+        SET_PARTY_CHARACTER Knight
 
         VISIBILITY true
 
