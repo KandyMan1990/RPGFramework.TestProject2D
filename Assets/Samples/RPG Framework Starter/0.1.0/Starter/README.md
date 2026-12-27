@@ -42,12 +42,12 @@ As with a new project from a template, a few steps come first:
 | `StarterModuleRouter` | The framework's routes, from `DefaultModuleRouter`, and the splash screen's: on to the title |
 | `Variable Map` | Every variable a framework package requires, with its default |
 | `Character Database` | The party's three characters, `Knight`, `Mage` and `Ranger`, each with its name's key in the `Characters` sheet |
-| `Item Database`, `Item Icons/` | Six items of three kinds, each kind's placeholder icon, exported to `StreamingAssets/Items.bin` |
+| `Item Database`, `Item Icons/` | Seven items of three kinds, each kind's placeholder icon, exported to `StreamingAssets/Items.bin` |
 | `Spell Database` | Three spells, Mend, Soothe and Ember, exported to `StreamingAssets/Spells.bin` |
 | `Equipment Database`, `Equipment Icons/` | Its slots and kinds, and six pieces from the Bronze Sword to the Charm, exported to `StreamingAssets/Equipment.bin` |
 | `Shop Database` | Three shops, GeneralStore, Armoury and MagicShop, exported to `StreamingAssets/Shops.bin` |
-| `Codex Database` | A Journal and a Bestiary, Arrival and the three enemies, their states in the map's `CodexJournal` and `CodexBestiary`, exported to `StreamingAssets/Codex.bin` |
-| `Items/` | The code behind the item database's own effect, `Battle`, and `StarterItemEffectDatabase`, which holds it by name for the global installer to bind; `StarterSpellProvider`, each member's spells, kept by `LearnedSpellStore`; `StarterSpellGoods`, which sells them, held by `StarterGoodsProviderDatabase` |
+| `Codex Database` | A Journal and a Bestiary, Arrival and the three enemies, their states in the map's `CodexJournal` and `CodexBestiary`, and the state each was last read in in `CodexJournalRead` and `CodexBestiaryRead`, exported to `StreamingAssets/Codex.bin` |
+| `Items/` | The code behind the item database's own effects, `Battle` and `RaiseMaxHp`, and `StarterItemEffectDatabase`, which holds them by name for the global installer to bind; `StarterSpellProvider`, each member's spells, kept by `LearnedSpellStore`; `StarterSpellGoods`, which sells them, held by `StarterGoodsProviderDatabase` |
 | `Starter Input Actions` | A **Player** map for the field and battle — `Movement`, `Confirm`, `Cancel`, `Menu`, the shoulders and triggers, `Start` and `Select` — and the **UI** map the menus and UI Toolkit read, with the menus' `Delete`. Confirm is E or the pad's south button, Enter and Space left free |
 | `Transitions/` | The transition config and database, using Core's fade, and the router's config |
 | `Dialogue/` | The dialogue window, using Core's, and its text styles |
@@ -67,16 +67,21 @@ As with a new project from a template, a few steps come first:
 - **Variables**: declare your game's in the `Variable Map`. When a framework package adds a required variable, **Add
   Missing Required Variables** in its inspector declares it.
 - **Items**: list your game's in the `Item Database`, its kinds first with their icons, then press **Export** in its
-  inspector. A player reads the file it writes, and a build refuses one that no longer matches the database. The six
+  inspector. A player reads the file it writes, and a build refuses one that no longer matches the database. The seven
   items' text keys (`Items/Potion`, `Items/PotionHelp` and so on) are for your own spreadsheet's `Items` sheet.
 - **What an item does** is its effect's code. `Heal`, `Revive` and `Camp` are RPG Framework Core's own, over each
   member's `Hp` and `MaxHp` in the `Roster`: the Potion heals one member 50, Salts bring a knocked-out member back with
   an eighth of their maximum, and the Tent restores everyone where saving is allowed. **Add Core's Effects** in the
   database's inspector declares them. Your game's own effects are each an `IItemEffect` in `Items/`, held under its
   name's hash by `StarterItemEffectDatabase`: here `Battle`, which starts the battle its two names give, an encounter
-  and an arena, unless a countdown is shown. An effect the database declares with no code refuses every item naming
+  and an arena, unless a countdown is shown, and `RaiseMaxHp`, which the Ironwort uses to raise a member's maximum by 15,
+  to no more than 120. An effect the database declares with no code refuses every item naming
   it, and the editor says so. Declare a new effect on the database, write its class, and add it to
   `StarterItemEffectDatabase` under the same name.
+- **What the menu says of an item** is on its entry, each a key, none for one that says nothing: *Used Text* once it has
+  been used, as the Ironwort says by how much the maximum rose, the number `RaiseMaxHpEffect` answers with; *No Effect
+  Text* where it would change nothing, as the Ironwort at the maximum; *Refused Text* where it cannot be used, as the
+  Tent away from a save point. A spell has the first two, and Mend says when it heals no one.
 - **Spells**: list your game's in the `Spell Database` and press **Export** in its inspector, as for items. Mend and
   Soothe heal with Core's `Heal`, one member 60 or the whole party 30; Ember is a battle's alone, so the Magic menu
   greys it. What each member can cast is `StarterSpellProvider`'s: the spells they have learned, each a hash in the

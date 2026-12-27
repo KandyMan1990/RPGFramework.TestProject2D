@@ -44,6 +44,8 @@ MonoBehaviour:
       - {fileID: 11400000, guid: 2621c9b2ce5d44471b7e08005e48d117, type: 2}
       - {fileID: 11400000, guid: ce75441894da74149920dc03e4d6cba8, type: 2}
       - {fileID: 11400000, guid: dcaad0d69ef43417e928b33d469e8f2d, type: 2}
+      - {fileID: 11400000, guid: 960f46ca43bb447efab6a758f1b651b2, type: 2}
+      - {fileID: 11400000, guid: 4a4d462c534094e80902e35cca632248, type: 2}
       LocationName: 
       ExitTransition: 
       EntryTransition: 
@@ -87,8 +89,8 @@ MonoBehaviour:
       LocationName: 
       ExitTransition: 
       EntryTransition: 
-    m_ExportedLayoutHash: 5452057110370890101
-    m_ExportedOpCodeHash: 7084770736411769443
+    m_ExportedLayoutHash: 10427765635733071131
+    m_ExportedOpCodeHash: 12359727460614181599
     m_ExportedCodexHash: 961476729726439331
     m_ScriptFolder: Assets/Field
     m_ScriptNamespace: Test2D.Field

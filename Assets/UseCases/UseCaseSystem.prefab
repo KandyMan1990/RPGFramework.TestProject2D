@@ -10735,6 +10735,8 @@ MonoBehaviour:
 
         ADD_ITEM Salts 1
 
+        ADD_ITEM Ironwort 3
+
         RETURN'
       m_Slot: 0
   - m_EntityId: 24

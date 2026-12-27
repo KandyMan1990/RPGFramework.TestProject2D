@@ -67,6 +67,8 @@ namespace Test2D.Field
 						"UseCases",
 						"Items",
 						"Characters",
+						"Notices",
+						"Journal",
 					},
 					0UL,
 					0UL,
