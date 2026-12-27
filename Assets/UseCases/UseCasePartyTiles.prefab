@@ -17335,6 +17335,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: RPGFramework.Field::RPGFramework.Field.FieldCamera
   m_Id: 0
+  m_Shape: {x: 16, y: 9}
+  m_KeepShape: 0
 --- !u!114 &4563962153801973505
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -17394,7 +17396,7 @@ MonoBehaviour:
   Damping: 0
   SlowingDistance: 0
   OversizeWindow:
-    Enabled: 0
+    Enabled: 1
     MaxWindowSize: 0
     Padding: 0
   m_LegacyMaxWindowSize: -2
