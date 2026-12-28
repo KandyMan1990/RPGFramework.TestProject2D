@@ -24,6 +24,7 @@ namespace Test2D.PlayModeTests
         internal void TearDown()
         {
             m_Fixture.TearDown();
+            UseCaseClock.Restore();
         }
 
         /// <summary>

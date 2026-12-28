@@ -12,6 +12,7 @@ namespace Test2D.PlayModeTests
         internal const string ACTIONS        = "Assets/Samples/RPG Framework Starter/0.1.0/Starter/Starter Input Actions.inputactions";
         internal const string CONFIRM        = "Player/Confirm";
         internal const string BATTLE_CANCEL  = "Player/Cancel";
+        internal const string MENU_DELETE    = "UI/Delete";
         internal const string BATTLE_RESULT  = "UseCaseBattleResult";
         internal const string COUNTDOWN_LEFT = "UseCaseCountdownLeft";
         internal const string ANSWER         = "UseCaseAnswer";
