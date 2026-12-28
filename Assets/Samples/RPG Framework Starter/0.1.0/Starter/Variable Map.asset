@@ -566,7 +566,12 @@ MonoBehaviour:
       m_Width: 0
       m_Count: 1
       m_DefaultValue: 0
-    m_LastFieldId: 12
+    - m_Id: 13
+      m_Name: Statuses
+      m_Width: 8
+      m_Count: 8
+      m_DefaultValue: 0
+    m_LastFieldId: 13
     m_Offset: 96
     m_Description: 'Every playable character, a record each: who it is, whether they have joined, whether party select keeps them where they are, and the game''s own fields beside them. Its count is the game''s, and its defaults a new game''s'
     m_DefaultValue: 0
@@ -880,7 +885,7 @@ MonoBehaviour:
       m_Count: 27
       m_DefaultValue: 0
     m_LastFieldId: 2
-    m_Offset: 456
+    m_Offset: 864
     m_Description: 'The names the player chose, a record each: whose, as their name''s hash, zero for a free record, and the name, as UTF-8 text. Its count is how many the game lets the player name, and its name''s count the most bytes one can take. Its defaults are not used'
     m_DefaultValue: 0
     m_ElementDefaults: []
@@ -1060,4 +1065,15 @@ MonoBehaviour:
     m_Description: 'The seconds a line over the screen stays, one that waits for no one: an item received, a page added. Only its default is used: the game''s own, above zero'
     m_DefaultValue: 1077936128
     m_ElementDefaults: []
-  m_LastVariableId: 79
+  - m_Id: 80
+    m_Name: UseCaseHasStatus
+    m_Bank: 1
+    m_Width: 0
+    m_Count: 1
+    m_Fields: []
+    m_LastFieldId: 0
+    m_Offset: 82
+    m_Description: Whether UseCaseStatuses' GET_CHARACTER_STATUS found the leader poisoned
+    m_DefaultValue: 0
+    m_ElementDefaults: []
+  m_LastVariableId: 80

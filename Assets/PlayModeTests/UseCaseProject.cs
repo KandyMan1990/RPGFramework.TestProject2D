@@ -30,6 +30,9 @@ namespace Test2D.PlayModeTests
         internal const string UNJOINED_CHARACTER = "Ranger";
         internal const string ITEM_COUNT         = "UseCaseItemCount";
 
+        // Where UseCaseStatuses keeps whether the leader is poisoned.
+        internal const string HAS_STATUS = "UseCaseHasStatus";
+
         // UseCaseCodex's entry, its category, the element of the category's array it keeps its state in, and where the
         // script reads it.
         internal const string CODEX_ENTRY    = "Arrival";
