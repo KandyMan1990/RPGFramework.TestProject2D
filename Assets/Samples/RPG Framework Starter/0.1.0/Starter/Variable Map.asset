@@ -518,7 +518,7 @@ MonoBehaviour:
       m_DefaultValue: 0
     - m_Id: 3
       m_Name: Level
-      m_Width: 2
+      m_Width: 4
       m_Count: 1
       m_DefaultValue: 1
     - m_Id: 4
@@ -571,7 +571,12 @@ MonoBehaviour:
       m_Width: 8
       m_Count: 8
       m_DefaultValue: 0
-    m_LastFieldId: 13
+    - m_Id: 14
+      m_Name: Experience
+      m_Width: 6
+      m_Count: 1
+      m_DefaultValue: 0
+    m_LastFieldId: 14
     m_Offset: 96
     m_Description: 'Every playable character, a record each: who it is, whether they have joined, whether party select keeps them where they are, and the game''s own fields beside them. Its count is the game''s, and its defaults a new game''s'
     m_DefaultValue: 0

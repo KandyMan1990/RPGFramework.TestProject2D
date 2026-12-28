@@ -16,9 +16,12 @@ MonoBehaviour:
   - m_Name: Knight
     m_NameKey: Characters/Knight
     m_Portrait: {fileID: 0}
+    m_Class: Adventurer
   - m_Name: Mage
     m_NameKey: Characters/Mage
     m_Portrait: {fileID: 0}
+    m_Class: Adventurer
   - m_Name: Ranger
     m_NameKey: Characters/Ranger
     m_Portrait: {fileID: 0}
+    m_Class: Adventurer

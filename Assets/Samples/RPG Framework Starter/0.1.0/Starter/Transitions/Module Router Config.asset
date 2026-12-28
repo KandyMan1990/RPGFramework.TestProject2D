@@ -27,6 +27,11 @@ MonoBehaviour:
     m_Reveal: {fileID: 0}
     m_MusicFade: 0
     m_MusicFadeSeconds: 0
+  m_SpoilsOpening:
+    m_Cover: {fileID: 0}
+    m_Reveal: {fileID: 0}
+    m_MusicFade: 0
+    m_MusicFadeSeconds: 0
   m_BattleEnding:
     m_Cover: {fileID: 0}
     m_Reveal: {fileID: 0}
@@ -47,3 +52,4 @@ MonoBehaviour:
     m_Reveal: {fileID: 0}
     m_MusicFade: 2
     m_MusicFadeSeconds: 2
+  m_SpoilsOverTheBattle: 0

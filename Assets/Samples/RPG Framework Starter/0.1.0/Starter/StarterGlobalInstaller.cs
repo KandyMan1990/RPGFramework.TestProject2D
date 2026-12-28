@@ -10,6 +10,7 @@ using RPGFramework.Core.Databases;
 using RPGFramework.Core.Dialogue.UI;
 using RPGFramework.Core.Equipment;
 using RPGFramework.Core.Items;
+using RPGFramework.Core.Levels;
 using RPGFramework.Core.Memory;
 using RPGFramework.Core.SharedTypes;
 using RPGFramework.Core.Shops;
@@ -111,11 +112,13 @@ namespace StarterSample
             container.BindSingleton<IBattleArgsStore, BattleArgsStore>();
             container.BindSingleton<IBattleModeStore, BattleModeStore>();
             container.BindSingleton<IBattleCompleteStateStore, BattleCompleteStateStore>();
+            container.BindSingleton<IBattleSpoilsStore, BattleSpoilsStore>();
 
             container.BindSingleton<IItemEffectDatabase, StarterItemEffectDatabase>();
             container.BindSingleton<ILearnedSpellStore, LearnedSpellStore>();
             container.BindSingleton<ISpellProvider, StarterSpellProvider>();
             container.BindSingleton<IEquipmentProvider, StarterEquipmentProvider>();
+            container.BindSingleton<IGrowthProvider, StarterGrowthProvider>();
             container.BindSingleton<IGoodsProviderDatabase, StarterGoodsProviderDatabase>();
         }
 
