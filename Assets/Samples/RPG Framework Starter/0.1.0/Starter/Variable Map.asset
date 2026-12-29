@@ -1081,4 +1081,15 @@ MonoBehaviour:
     m_Description: Whether UseCaseStatuses' GET_CHARACTER_STATUS found the leader poisoned
     m_DefaultValue: 0
     m_ElementDefaults: []
-  m_LastVariableId: 80
+  - m_Id: 81
+    m_Name: UseCaseFishBitten
+    m_Bank: 1
+    m_Width: 0
+    m_Count: 1
+    m_Fields: []
+    m_LastFieldId: 0
+    m_Offset: 83
+    m_Description: Whether UseCaseFishing's HAS_FISH_BITTEN found that a fish had bitten
+    m_DefaultValue: 0
+    m_ElementDefaults: []
+  m_LastVariableId: 81
