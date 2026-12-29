@@ -1,10 +1,9 @@
+using RPGFramework.Battle;
 using RPGFramework.Battle.Databases;
 using RPGFramework.Battle.SharedTypes;
 using RPGFramework.DI;
 using RPGFramework.Field;
 using RPGFramework.Field.SharedTypes;
-using Test2D.Battle;
-using Test2D.Field;
 using UnityEngine;
 
 namespace Test2D.DebugRoom
@@ -16,9 +15,9 @@ namespace Test2D.DebugRoom
 
         public override void InstallBindings(IDIContainer container)
         {
-            container.BindInterfacesToSelfSingleton<FieldDatabase>();
+            container.BindSingleton<IDebugFieldNameLoader, DebugFieldNameLoader>();
             container.BindSingleton<IDebugSpawnPointLoader, DebugSpawnPointLoader>();
-            container.BindSingleton<IDebugBattleArenaDatabase, BattleArenaDatabase>();
+            container.BindSingleton<IDebugBattleArenaNameLoader, DebugBattleArenaNameLoader>();
             container.BindSingletonFromInstance<IDebugBattleEncounterDatabase>(m_Encounters);
         }
     }

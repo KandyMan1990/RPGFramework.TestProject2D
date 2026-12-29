@@ -18,15 +18,17 @@ As with a new project from a template, a few steps come first:
    Field Sample's `FieldModule`; both scenes' input adapters already use the Starter's actions.
 2. **Install the menu's text**: RPG Framework > Menu > Install Sample Text. The game reads its text from
    `StreamingAssets` as it starts, and a sample cannot put files there itself.
-3. **Export the fields**: RPG Framework > Game Data, its Fields tab, **Create Field Designer Data**, then **Add New Field Entry** for each of the 2D Field
-   Sample's fields, its **Field Prefab** `SampleField` and then `SampleTileField`; set **Script Folder** to the 2D Field
-   Sample's folder and **Script Namespace** to `RPGFramework.Field.Sample2D`, then **Export** on the window's toolbar.
-   It builds the fields' bundles into `StreamingAssets` and writes the sample's `FieldDatabase.cs` again.
+3. **Export the game's data**: RPG Framework > Game Data, its Fields tab, **Create Field Designer Data**, then **Add New Field Entry** for each of the 2D Field
+   Sample's fields, its **Field Prefab** `SampleField` and then `SampleTileField`; then **Export All** on the window's
+   toolbar. It writes the fields' bundles and their list, `Fields.bin`, and a file for each database — the characters, the
+   items, the spells and the rest — into `StreamingAssets`, where the game reads them. Until
+   you have a spreadsheet of your own, the text step 2 installed is what every key is checked against.
 4. **Make the Starter's actions the project's**: Edit > Project Settings > Input System Package, **Project-wide
    Actions**: `Starter Input Actions`. The menus move between their buttons with its **UI** map.
 5. **List the scenes in the build**: File > Build Profiles, **Scene List**: `Entry Point` first, then
    `SplashScreenModule`, `MenuModule` and `FieldModule`. A module's scene is loaded by name, so one left out fails as
-   it loads.
+   it loads. **A player build also needs a `BattleModule` scene**, which no sample has: make one as RPG Framework Battle's
+   README says, *Setting up the battle scene*, and list it too.
 6. **Open `Entry Point` and press Play**: the splash screen, then the title. **New Game** begins in `SampleField`,
    which the variable map's `CurrentField` names; its gateway on the right leads to `SampleTileField`.
 
@@ -41,7 +43,7 @@ As with a new project from a template, a few steps come first:
 | `StarterModuleDatabase` | Each module's id to the interface its scene binds, and the scene's name |
 | `StarterModuleRouter` | The framework's routes, from `DefaultModuleRouter`, and the splash screen's: on to the title |
 | `Variable Map` | Every variable a framework package requires, with its default |
-| `Character Database` | The party's three characters, `Knight`, `Mage` and `Ranger`, each with its name's key in the `Characters` sheet |
+| `Character Database` | The party's three characters, `Knight`, `Mage` and `Ranger`, each with its name's key in the `Characters` sheet and its class, exported to `StreamingAssets/Characters.bin` |
 | `Item Database`, `Item Icons/` | Seven items of three kinds, each kind's placeholder icon, exported to `StreamingAssets/Items.bin` |
 | `Spell Database` | Three spells, Mend, Soothe and Ember, exported to `StreamingAssets/Spells.bin` |
 | `Equipment Database`, `Equipment Icons/` | Its slots and kinds, and six pieces from the Bronze Sword to the Charm, exported to `StreamingAssets/Equipment.bin` |

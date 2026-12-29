@@ -32,7 +32,7 @@ namespace StarterSample.Items
             m_EmberLearnt = Fnv1a64.Hash(SHEET + "/EmberLearnt");
         }
 
-        string[] IGrowthProvider.SheetNames => new[] { SHEET };
+        ulong[] IGrowthProvider.Sheets => new[] { Fnv1a64.Hash(SHEET) };
 
         ulong[] IGrowthProvider.OnLevelGained(int record, int level)
         {

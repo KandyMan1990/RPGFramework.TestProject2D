@@ -19,26 +19,31 @@ MonoBehaviour:
       LocationName: 
       ExitTransition: 
       EntryTransition: 
+      SharedBundles: 5dcde5fb5a0b144a5030fe5dc423feabq
     - Prefab: {fileID: 4253138456586455322, guid: 84a13061efd99406c979b6d437830e0e, type: 3}
       LocalisationSheets: []
       LocationName: 
       ExitTransition: 
       EntryTransition: 
+      SharedBundles: 5dcde5fb5a0b144a5030fe5dc423feabq
     - Prefab: {fileID: 5008870967991959125, guid: ad657778df89b45ffa9387182abf8e1b, type: 3}
       LocalisationSheets: []
       LocationName: 
       ExitTransition: 
       EntryTransition: 
+      SharedBundles: 5dcde5fb5a0b144a5030fe5dc423feabq
     - Prefab: {fileID: 4253138456586455322, guid: 65d67602e9fb243129caaf4a2118e2c4, type: 3}
       LocalisationSheets: []
       LocationName: 
       ExitTransition: 
       EntryTransition: 
+      SharedBundles: 5dcde5fb5a0b144a5030fe5dc423feabq
     - Prefab: {fileID: 4253138456586455322, guid: 7ff2e1a8077a14b4fb17b17629a51007, type: 3}
       LocalisationSheets: []
       LocationName: 
       ExitTransition: 
       EntryTransition: 
+      SharedBundles: 5dcde5fb5a0b144aq
     - Prefab: {fileID: 5008870967991959125, guid: 1bd58cbf8d1e74369b3dd1f17c862a97, type: 3}
       LocalisationSheets:
       - {fileID: 11400000, guid: 2621c9b2ce5d44471b7e08005e48d117, type: 2}
@@ -49,48 +54,69 @@ MonoBehaviour:
       LocationName: 
       ExitTransition: 
       EntryTransition: 
+      SharedBundles: 5dcde5fb5a0b144a5030fe5dc423feabq
     - Prefab: {fileID: 5008870967991959125, guid: d64e78a5edaac4523a84b303e5517079, type: 3}
       LocalisationSheets: []
       LocationName: 
       ExitTransition: 
       EntryTransition: 
+      SharedBundles: 5dcde5fb5a0b144a5030fe5dc423feabq
     - Prefab: {fileID: 5008870967991959125, guid: 6eec85f0b30f54212b98efd675c36c91, type: 3}
       LocalisationSheets: []
       LocationName: 
       ExitTransition: 
       EntryTransition: 
+      SharedBundles: 5dcde5fb5a0b144a5030fe5dc423feabq
     - Prefab: {fileID: 4253138456586455322, guid: b7351a30f05e84ad3a427b6220e45506, type: 3}
       LocalisationSheets: []
       LocationName: 
       ExitTransition: 
       EntryTransition: 
+      SharedBundles: 5dcde5fb5a0b144a5030fe5dc423feabq
     - Prefab: {fileID: 4253138456586455322, guid: 34e09b817901e4ae3afe5a77910d5777, type: 3}
       LocalisationSheets: []
       LocationName: 
       ExitTransition: 
       EntryTransition: 
+      SharedBundles: 5dcde5fb5a0b144a5030fe5dc423feabq
     - Prefab: {fileID: 4253138456586455322, guid: ada39aa8fd6234dcb9ae547f83881bfc, type: 3}
       LocalisationSheets: []
       LocationName: 
       ExitTransition: 
       EntryTransition: 
+      SharedBundles: 5dcde5fb5a0b144a5030fe5dc423feabq
     - Prefab: {fileID: 4253138456586455322, guid: f7067722f52ec4e6d87793c9601392ed, type: 3}
       LocalisationSheets: []
       LocationName: 
       ExitTransition: 
       EntryTransition: 
+      SharedBundles: 5dcde5fb5a0b144a5030fe5dc423feabq
     - Prefab: {fileID: 4253138456586455322, guid: e6cec0b1f25e44d3aaf23f5852d59a75, type: 3}
       LocalisationSheets: []
       LocationName: 
       ExitTransition: 
       EntryTransition: 
+      SharedBundles: 5dcde5fb5a0b144a5030fe5dc423feabq
     - Prefab: {fileID: 4253138456586455322, guid: 0cfbcbc1604aa42c4921ad1e138f747b, type: 3}
       LocalisationSheets: []
       LocationName: 
       ExitTransition: 
       EntryTransition: 
+      SharedBundles: 5dcde5fb5a0b144a5030fe5dc423feabq
+    m_SharedBundles:
+    - Name: Sprites
+      Assets:
+      - e260cfa7296ee7642b167f1eb5be5023
+      - a97c105638bdf8b4a8650670310a4cd3
+      - d3125b211b3fc454e869f4224828d1dc
+    - Name: Character
+      Assets:
+      - 475f66ec17ae14ab48a9ef6cd99e0aa2
+      - d8902a7bd42464f2c9cbd33eaa0f6fe3
+      - dfdb9d82465f2456a91b55f63cea73fd
+      - 73b8c9ebcc85d4fb69e6621f8d4348f2
+      - ab83c53a93fa0445ea963f42403a2b3a
     m_ExportedLayoutHash: 10156755718607059803
     m_ExportedOpCodeHash: 6628133865592631341
     m_ExportedCodexHash: 961476729726439331
-    m_ScriptFolder: Assets/Field
-    m_ScriptNamespace: Test2D.Field
+    m_ExportedSharedHash: 16722082282043792731

@@ -28,7 +28,7 @@ namespace StarterSample.Items
 
         GoodsPurchase IGoodsProvider.Purchase => GoodsPurchase.Member;
 
-        string[] IGoodsProvider.SheetNames => m_Spells.SheetNames;
+        ulong[] IGoodsProvider.Sheets => m_Spells.Sheets;
 
         async Task IGoodsProvider.LoadAsync()
         {
