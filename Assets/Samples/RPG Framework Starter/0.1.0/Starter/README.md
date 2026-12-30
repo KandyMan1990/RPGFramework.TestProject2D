@@ -20,7 +20,7 @@ As with a new project from a template, a few steps come first:
    `StreamingAssets` as it starts, and a sample cannot put files there itself.
 3. **Export the game's data**: RPG Framework > Game Data, its Fields tab, **Create Field Designer Data**, then **Add New Field Entry** for each of the 2D Field
    Sample's fields, its **Field Prefab** `SampleField` and then `SampleTileField`; then **Export All** on the window's
-   toolbar. It writes the fields' bundles and their list, `Fields.bin`, and a file for each database — the characters, the
+   toolbar. Press **Sort By Height** too where the tab shows it, so that whoever is lower on the screen is drawn in front. It writes the fields' bundles and their list, `Fields.bin`, and a file for each database — the characters, the
    items, the spells and the rest — into `StreamingAssets`, where the game reads them. Until
    you have a spreadsheet of your own, the text step 2 installed is what every key is checked against.
 4. **Make the Starter's actions the project's**: Edit > Project Settings > Input System Package, **Project-wide

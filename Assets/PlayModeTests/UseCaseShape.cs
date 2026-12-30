@@ -7,8 +7,9 @@ using UnityEngine.UIElements;
 namespace Test2D.PlayModeTests
 {
     /// <summary>
-    /// The game's UI and the field's view drawn to a texture of another shape, as on a wider or a taller screen, and where
+    /// The game's UI and the field's view drawn to textures of another shape, as on a wider or a taller screen, and where
     /// their parts then are, in the UI's own units. Every screen of the game shares Core's Panel Settings but the transitions'.
+    /// Each has a texture of its own, so what is read of the field has nothing of the UI over it, Field's debug lines above all.
     /// </summary>
     internal sealed class UseCaseShape
     {
@@ -26,6 +27,7 @@ namespace Test2D.PlayModeTests
 
         private PanelSettings m_Settings;
         private RenderTexture m_Texture;
+        private RenderTexture m_View;
 
         internal UseCaseShape(int width, int height) : this(width, height, false)
         {
@@ -54,6 +56,7 @@ namespace Test2D.PlayModeTests
             }
 
             Object.DestroyImmediate(m_Texture);
+            Object.DestroyImmediate(m_View);
             m_Settings = null;
         }
 
@@ -184,24 +187,52 @@ namespace Test2D.PlayModeTests
             return new Vector2(pixel.x, m_Height - pixel.y) * units - UseCaseUI.Find("Root").worldBound.position;
         }
 
+        /// <summary>What is drawn at a place in the field, as the last frame left it.</summary>
+        internal Color ColourAt(Vector3 world)
+        {
+            Vector3       pixel = UseCaseScreen.View().WorldToScreenPoint(world);
+            RenderTexture last  = RenderTexture.active;
+            Texture2D     read  = new Texture2D(1, 1, TextureFormat.RGBA32, false);
+
+            RenderTexture.active = m_View;
+            read.ReadPixels(new Rect(Mathf.Floor(pixel.x), Mathf.Floor(pixel.y), 1f, 1f), 0, 0);
+            RenderTexture.active = last;
+
+            Color colour = read.GetPixel(0, 0);
+
+            Object.DestroyImmediate(read);
+
+            return colour;
+        }
+
         private void Draw()
         {
-            RenderTexture last = m_Texture;
+            RenderTexture lastTexture = m_Texture;
+            RenderTexture lastView    = m_View;
 
             m_Settings = UseCaseUI.SettingsOf("Root");
-            m_Texture  = new RenderTexture(m_Width, m_Height, 24);
+            m_Texture  = Create();
+            m_View     = Create();
 
-            m_Texture.Create();
-
-            UseCaseScreen.View().targetTexture = m_Texture;
+            UseCaseScreen.View().targetTexture = m_View;
             m_Settings.targetTexture           = m_Texture;
 
             AddNotch();
 
-            if (last != null)
+            if (lastTexture != null)
             {
-                Object.DestroyImmediate(last);
+                Object.DestroyImmediate(lastTexture);
+                Object.DestroyImmediate(lastView);
             }
+        }
+
+        private RenderTexture Create()
+        {
+            RenderTexture texture = new RenderTexture(m_Width, m_Height, 24);
+
+            texture.Create();
+
+            return texture;
         }
 
         private Rect Screen()

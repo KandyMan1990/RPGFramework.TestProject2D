@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 7781910759366570498}
   - component: {fileID: 3222594125889077614}
   - component: {fileID: 916464787375393256}
+  - component: {fileID: 9152598453845930930}
   m_Layer: 0
   m_Name: Player0
   m_TagString: Untagged
@@ -116,6 +117,19 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 1, y: 0.5}
   m_Direction: 1
+--- !u!210 &9152598453845930930
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 443063926554735627}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
+  m_Sort3DAs2D: 0
 --- !u!1 &457155313166439609
 GameObject:
   m_ObjectHideFlags: 0
@@ -15557,7 +15571,7 @@ TilemapRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: -1
+  m_SortingOrder: -10
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
   m_ChunkCullingBounds: {x: 0, y: 0, z: 0}
@@ -16143,6 +16157,7 @@ GameObject:
   - component: {fileID: 2173561364602495019}
   - component: {fileID: 2674244773539525862}
   - component: {fileID: 2879072397857873338}
+  - component: {fileID: 7881684949081963406}
   m_Layer: 0
   m_Name: UseCaseFollower22
   m_TagString: Untagged
@@ -16261,6 +16276,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: RPGFramework.Field::RPGFramework.Field.FieldInteractionTrigger
   m_InteractionAngle: 360
   m_InteractionRange: 1
+--- !u!210 &7881684949081963406
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3087792683048802758}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
+  m_Sort3DAs2D: 0
 --- !u!1 &3394879843098060744
 GameObject:
   m_ObjectHideFlags: 0
@@ -16910,7 +16938,7 @@ TilemapRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: -1
+  m_SortingOrder: -9
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
   m_ChunkCullingBounds: {x: 0, y: 0, z: 0}
@@ -16930,6 +16958,7 @@ GameObject:
   - component: {fileID: 5415289454810815308}
   - component: {fileID: 6857775564332371222}
   - component: {fileID: 5904227747903018515}
+  - component: {fileID: 3761709490414441939}
   m_Layer: 0
   m_Name: UseCaseStatuses9
   m_TagString: Untagged
@@ -16983,6 +17012,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: RPGFramework.Field::RPGFramework.Field.FieldInteractionTrigger
   m_InteractionAngle: 360
   m_InteractionRange: 1
+--- !u!210 &3761709490414441939
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5109778355530500962}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
+  m_Sort3DAs2D: 0
 --- !u!1 &5131712257857224344
 GameObject:
   m_ObjectHideFlags: 0
@@ -17202,6 +17244,7 @@ GameObject:
   - component: {fileID: 5726438093729905220}
   - component: {fileID: 7501603227504263111}
   - component: {fileID: 7605540504862425764}
+  - component: {fileID: 1530854489548634397}
   m_Layer: 0
   m_Name: UseCaseCatchUp8
   m_TagString: Untagged
@@ -17255,6 +17298,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: RPGFramework.Field::RPGFramework.Field.FieldInteractionTrigger
   m_InteractionAngle: 360
   m_InteractionRange: 1
+--- !u!210 &1530854489548634397
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6408824552134050015}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
+  m_Sort3DAs2D: 0
 --- !u!1 &6457339174943137350
 GameObject:
   m_ObjectHideFlags: 0
@@ -17311,6 +17367,7 @@ GameObject:
   - component: {fileID: 8336081224628685257}
   - component: {fileID: 3654984080769423688}
   - component: {fileID: 2266441871884227449}
+  - component: {fileID: 513405705163573113}
   m_Layer: 0
   m_Name: UseCaseResetFollowers6
   m_TagString: Untagged
@@ -17364,6 +17421,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: RPGFramework.Field::RPGFramework.Field.FieldInteractionTrigger
   m_InteractionAngle: 360
   m_InteractionRange: 1
+--- !u!210 &513405705163573113
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6669650158171247062}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
+  m_Sort3DAs2D: 0
 --- !u!1 &7618323118980356346
 GameObject:
   m_ObjectHideFlags: 0
@@ -17469,6 +17539,7 @@ GameObject:
   - component: {fileID: 4135644818313986431}
   - component: {fileID: 5543574884971223118}
   - component: {fileID: 261020137685265627}
+  - component: {fileID: 8472382957229753665}
   m_Layer: 0
   m_Name: UseCaseFollower11
   m_TagString: Untagged
@@ -17587,6 +17658,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: RPGFramework.Field::RPGFramework.Field.FieldInteractionTrigger
   m_InteractionAngle: 360
   m_InteractionRange: 1
+--- !u!210 &8472382957229753665
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7656866565774632386}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
+  m_Sort3DAs2D: 0
 --- !u!1 &8774546775208105385
 GameObject:
   m_ObjectHideFlags: 0
@@ -17598,6 +17682,7 @@ GameObject:
   - component: {fileID: 4971249258058604039}
   - component: {fileID: 6235390094046408804}
   - component: {fileID: 2887976969372153123}
+  - component: {fileID: 3454279531251770012}
   m_Layer: 0
   m_Name: UseCaseStopFollowing4
   m_TagString: Untagged
@@ -17651,6 +17736,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: RPGFramework.Field::RPGFramework.Field.FieldInteractionTrigger
   m_InteractionAngle: 360
   m_InteractionRange: 1
+--- !u!210 &3454279531251770012
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8774546775208105385}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
+  m_Sort3DAs2D: 0
 --- !u!1 &8782707871476573445
 GameObject:
   m_ObjectHideFlags: 0
@@ -17662,6 +17760,7 @@ GameObject:
   - component: {fileID: 6481217819882404269}
   - component: {fileID: 4656615267155218610}
   - component: {fileID: 3503799347094548894}
+  - component: {fileID: 8799290725973338035}
   m_Layer: 0
   m_Name: UseCaseAroundCorner7
   m_TagString: Untagged
@@ -17715,6 +17814,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: RPGFramework.Field::RPGFramework.Field.FieldInteractionTrigger
   m_InteractionAngle: 360
   m_InteractionRange: 1
+--- !u!210 &8799290725973338035
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8782707871476573445}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
+  m_Sort3DAs2D: 0
 --- !u!1 &9193818982670624202
 GameObject:
   m_ObjectHideFlags: 0
@@ -17726,6 +17838,7 @@ GameObject:
   - component: {fileID: 5927695382620405907}
   - component: {fileID: 1589112300755018505}
   - component: {fileID: 1946322411335448192}
+  - component: {fileID: 8672071461345159490}
   m_Layer: 0
   m_Name: UseCaseJoinParty5
   m_TagString: Untagged
@@ -17779,6 +17892,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: RPGFramework.Field::RPGFramework.Field.FieldInteractionTrigger
   m_InteractionAngle: 360
   m_InteractionRange: 1
+--- !u!210 &8672071461345159490
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9193818982670624202}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
+  m_Sort3DAs2D: 0
 --- !u!1001 &8486732647691929336
 PrefabInstance:
   m_ObjectHideFlags: 0

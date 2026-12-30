@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 7781910759366570498}
   - component: {fileID: 3222594125889077614}
   - component: {fileID: 916464787375393256}
+  - component: {fileID: 1138552490953643129}
   m_Layer: 0
   m_Name: Player0
   m_TagString: Untagged
@@ -116,6 +117,19 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 1, y: 0.5}
   m_Direction: 1
+--- !u!210 &1138552490953643129
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 443063926554735627}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
+  m_Sort3DAs2D: 0
 --- !u!1 &457155313166439609
 GameObject:
   m_ObjectHideFlags: 0
@@ -15558,7 +15572,7 @@ TilemapRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: -1
+  m_SortingOrder: -10
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
   m_ChunkCullingBounds: {x: 0, y: 0, z: 0}
@@ -15592,6 +15606,7 @@ GameObject:
   - component: {fileID: 6739094649699258890}
   - component: {fileID: 4626365687020365995}
   - component: {fileID: 4799639445241412606}
+  - component: {fileID: 3848198443810424977}
   m_Layer: 0
   m_Name: UseCaseFootstepsOff2
   m_TagString: Untagged
@@ -15710,6 +15725,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: RPGFramework.Field::RPGFramework.Field.FieldInteractionTrigger
   m_InteractionAngle: 360
   m_InteractionRange: 1
+--- !u!210 &3848198443810424977
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1895511193598035019}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
+  m_Sort3DAs2D: 0
 --- !u!1 &2428248030609497445
 GameObject:
   m_ObjectHideFlags: 0
@@ -15768,6 +15796,7 @@ GameObject:
   - component: {fileID: 2274676056011078052}
   - component: {fileID: 2509750119129298738}
   - component: {fileID: 3465600742571600765}
+  - component: {fileID: 8792000583618698588}
   m_Layer: 0
   m_Name: UseCaseClimb3
   m_TagString: Untagged
@@ -15886,6 +15915,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: RPGFramework.Field::RPGFramework.Field.FieldInteractionTrigger
   m_InteractionAngle: 360
   m_InteractionRange: 1
+--- !u!210 &8792000583618698588
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2761487648684110035}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
+  m_Sort3DAs2D: 0
 --- !u!1 &3926218167831821835
 GameObject:
   m_ObjectHideFlags: 0
@@ -16277,7 +16319,7 @@ TilemapRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: -1
+  m_SortingOrder: -9
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
   m_ChunkCullingBounds: {x: 0, y: 0, z: 0}
@@ -16299,6 +16341,7 @@ GameObject:
   - component: {fileID: 5067716550823276926}
   - component: {fileID: 6755410529165230581}
   - component: {fileID: 4740705462156033094}
+  - component: {fileID: 6680608980220812189}
   m_Layer: 0
   m_Name: UseCaseFootsteps1
   m_TagString: Untagged
@@ -16417,6 +16460,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: RPGFramework.Field::RPGFramework.Field.FieldInteractionTrigger
   m_InteractionAngle: 360
   m_InteractionRange: 1
+--- !u!210 &6680608980220812189
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5841684248801402265}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
+  m_Sort3DAs2D: 0
 --- !u!1 &7328310542267491668
 GameObject:
   m_ObjectHideFlags: 0

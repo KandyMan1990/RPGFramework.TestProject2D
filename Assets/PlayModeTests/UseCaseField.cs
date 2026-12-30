@@ -28,6 +28,8 @@ namespace Test2D.PlayModeTests
         internal const string PARTY_TILES = "UseCasePartyTiles";
         internal const string ANIMATION_TILES = "UseCaseAnimationTiles";
         internal const string MOVEMENT_TILES = "UseCaseMovementTiles";
+        internal const string DEPTH = "UseCaseDepth";
+        internal const string DEPTH_TILES = "UseCaseDepthTiles";
 
         /// <summary>The field loaded, or null while none is, or the next is loading before the last has gone.</summary>
         internal static FieldEntities Loaded()
