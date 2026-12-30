@@ -31,7 +31,7 @@ namespace Test2D.PlayModeTests.SystemAndModules
         [UnityTest]
         public IEnumerator ThenTheGameIsAutosaved()
         {
-            yield return UseCaseGame.Enter(UseCaseProject.STARTING_FIELD, 1);
+            yield return UseCaseGame.Enter(UseCaseProject.SAMPLE_FIELD, 1);
 
             Assert.That(UseCaseAutosaves.IsWritten(UseCaseAutosaves.FIRST), Is.False, "nothing autosaved as the field was entered");
 
