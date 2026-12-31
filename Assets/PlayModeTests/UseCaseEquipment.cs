@@ -17,6 +17,7 @@ namespace Test2D.PlayModeTests
         internal const string BRONZE_SWORD = "BronzeSword";
         internal const string IRON_SWORD   = "IronSword";
         internal const string LEATHER_VEST = "LeatherVest";
+        internal const string CHAIN_MAIL   = "ChainMail";
         internal const string CHARM        = "Charm";
 
         // The slots, in the order the equipment database declares them.
@@ -24,9 +25,11 @@ namespace Test2D.PlayModeTests
         internal const int ARMOUR    = 1;
         internal const int ACCESSORY = 2;
 
-        // The leader's Attack in the BronzeSword, and in the IronSword.
+        // The leader's Attack with nothing on, in the BronzeSword, in the IronSword, and with the Charm beside it.
+        internal const int BARE_ATTACK   = 1;
         internal const int ATTACK        = 5;
         internal const int RAISED_ATTACK = 10;
+        internal const int BEST_ATTACK   = 12;
 
         internal const string ATTACK_FIELD = "Attack";
         internal const string RAISED       = "rpg-raised";
