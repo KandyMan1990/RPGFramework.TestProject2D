@@ -28,6 +28,7 @@ namespace Test2D.PlayModeTests
         internal const string CHARACTER_JOINED   = "UseCaseCharacterJoined";
         internal const string FIRST_CHARACTER    = "Knight";
         internal const string SECOND_CHARACTER   = "Mage";
+        internal const string THIRD_CHARACTER    = "Ranger";
         internal const string UNJOINED_CHARACTER = "Ranger";
         internal const string ITEM_COUNT         = "UseCaseItemCount";
 
