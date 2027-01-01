@@ -61,6 +61,24 @@ MonoBehaviour:
       m_Name: 
       m_Text: "CAST_LINE 1\nLABEL Waiting\nHAS_FISH_BITTEN $UseCaseFishBitten\nIF_BOOL $UseCaseFishBitten == false\n    YIELD\n    GOTO_JUMP Waiting\nEND_IF\nADD_ITEM GateKey 1\nRETURN"
       m_Slot: 0
+  - m_EntityId: 1
+    m_Name: UseCaseRestoreMp1
+    m_Body: {fileID: 0}
+    m_Scripts:
+    - m_Type: 0
+      m_Name: 
+      m_Text: RETURN
+      m_Slot: 0
+    - m_Type: 1
+      m_Name: 
+      m_Text: 'SET_UINT $Roster[0].Mp 5
+
+        SET_UINT $Roster[1].Mp 5
+
+        RESTORE_MP Slot0
+
+        RETURN'
+      m_Slot: 0
   m_FormatVersion: 0
   m_Compiled: []
   m_AnimationNames: []

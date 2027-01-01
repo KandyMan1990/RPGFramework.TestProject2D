@@ -9,7 +9,8 @@ namespace Test2D.Field
         public override void InstallBindings(IDIContainer container)
         {
             container.BindSingleton<FishingLine, FishingLine>();
-            container.BindSingleton<IFieldGameOpCodeDatabase, FishingOpCodeDatabase>();
+            container.BindSingleton<PartyMp, PartyMp>();
+            container.BindSingleton<IFieldGameOpCodeDatabase, GameOpCodeDatabase>();
         }
     }
 }

@@ -3,7 +3,7 @@ using UnityEngine;
 namespace Test2D.Field
 {
     /// <summary>
-    /// When a fish bites, for the opcodes in <see cref="FishingOpCodeDatabase" />: something of the game's own that a script
+    /// When a fish bites, for the opcodes in <see cref="GameOpCodeDatabase" />: something of the game's own that a script
     /// starts, then waits for by asking.
     /// </summary>
     internal sealed class FishingLine
