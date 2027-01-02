@@ -14,6 +14,7 @@ namespace Test2D.PlayModeTests.GameOpCodes
     {
         private const string MP     = "Mp";
         private const string MAX_MP = "MaxMp";
+        private const string CATCH  = "GateKey";
 
         private UseCaseInput m_Input;
 
@@ -34,6 +35,9 @@ namespace Test2D.PlayModeTests.GameOpCodes
         {
             yield return UseCaseGame.Enter(UseCaseField.GAME_OPCODES, 0);
             yield return Wait.Until(() => Mp(UseCaseSpells.SECOND) == 5, 5f, "the script brought both to 5 MP");
+
+            // UseCaseFishing runs in this field too, and a catch still to come would go into the next test's new game.
+            yield return Wait.Until(() => UseCaseItems.Count(CATCH) == 1, 5f, "the field's other script caught its fish");
 
             uint maximum = UseCaseGame.ReadUint(CoreVariables.ROSTER, UseCaseItems.LEADER, MAX_MP);
 
