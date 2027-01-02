@@ -21,6 +21,7 @@ namespace Test2D.PlayModeTests
         internal const string ELSEWHERE = "UseCasePartiesElsewhere";
 
         internal const string PLATE     = "UseCasePlate";
+        internal const string WAY_OUT   = "UseCaseWayOut";
         internal const string BYSTANDER = "UseCaseBystander";
 
         /// <summary>How many parties UseCasePartiesChosen has the player choose.</summary>
@@ -95,6 +96,21 @@ namespace Test2D.PlayModeTests
         {
             Store.SetParty(1, new[] { ThirdCharacter });
             UseCaseGame.WriteBool("PartySwitchEnabled", canSwitch);
+        }
+
+        /// <summary>
+        /// Somebody named as the leader behind the party menu, the field having shown them by the time it closes and run whatever
+        /// the change starts.
+        /// </summary>
+        internal static IEnumerator LeadWith(UseCaseInput input, ulong character)
+        {
+            yield return UseCaseMenu.OpenPartyMenu(input);
+
+            Store.SetLeader(character);
+
+            yield return UseCaseGame.CloseMenu(input);
+            yield return Wait.Until(UseCaseGame.TakesInput, 5f, "the field took the player's input back");
+            yield return Wait.Seconds(0.5f);
         }
 
         /// <summary>X pressed until this party is played, as a press while the field still fades in is refused.</summary>
